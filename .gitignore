@@ -1,4 +1,7 @@
-# Repo-wide ignores. Complements acm-sac/.gitignore (LaTeX build output) and src/.gitignore.
+# Repo-wide ignores. Complements src/.gitignore.
+
+# The paper lives in its own repository; the local folder is kept but not tracked here.
+/acm-sac/
 
 # OS / editor
 .DS_Store
