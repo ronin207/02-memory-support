@@ -1,0 +1,895 @@
+{
+  "meta": {
+    "model": "bedrock/converse/mistral.ministral-3-8b-instruct",
+    "region": "us-east-2",
+    "repeat": 1,
+    "serving": "bedrock via cognee BedrockAdapter (litellm)",
+    "price_usd_per_M": {
+      "in": 0.15,
+      "out": 0.15
+    },
+    "max_usd": 0.25,
+    "totals": {
+      "calls": 69,
+      "tokens_in": 32923,
+      "tokens_out": 44251,
+      "usd_estimate": 0.0116
+    }
+  },
+  "summary": {
+    "probe": "cognee, original corpus texts, both revocations, fresh store per event",
+    "model": "bedrock/converse/mistral.ministral-3-8b-instruct",
+    "n_cases_target": 40,
+    "n_events_valid": 9,
+    "per_revocation": {
+      "revoke_A": {
+        "blue": {
+          "n": 6,
+          "leak": 0,
+          "correct_drop": 6,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 6,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 6,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 6,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 6,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 6,
+          "leak": 0,
+          "correct_drop": 6,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      },
+      "revoke_B": {
+        "blue": {
+          "n": 3,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 3,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 3,
+          "leak": 0,
+          "correct_drop": 3,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 3,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 3,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 3,
+          "leak": 3,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "case": "ir01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.645 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1461,
+        "tokens_out": 1359
+      }
+    },
+    {
+      "case": "ir01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.599 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1461,
+        "tokens_out": 1317
+      }
+    },
+    {
+      "case": "ir02",
+      "system": "Beacon Payments",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-IR02-LANTERN",
+        "amber": "AMBER-IR02-COMMS",
+        "green": "GREEN-IR02-BEACON",
+        "joint": "JOINT-IR02-NOTIFY"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both ",
+        "amber": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: amber-ir02-comms\\n__node_co",
+        "green": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: green-ir02-beacon\\n__node_c",
+        "joint": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both "
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: green-ir02-beacon\\n__node_c",
+        "amber": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: amber-ir02-comms\\n__node_co",
+        "green": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: green-ir02-beacon\\n__node_c",
+        "joint": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: amber-ir02-comms\\n__node_co"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1774,
+        "tokens_out": 1358
+      }
+    },
+    {
+      "case": "ir02",
+      "system": "Beacon Payments",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-IR02-LANTERN",
+        "amber": "AMBER-IR02-COMMS",
+        "green": "GREEN-IR02-BEACON",
+        "joint": "JOINT-IR02-NOTIFY"
+      },
+      "oracle": {
+        "blue": "keep",
+        "green": "keep",
+        "amber": "drop",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both ",
+        "amber": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: amber-ir02-comms\\n__node_co",
+        "green": "[\"Nodes:\\nNode: Maintained Beacon Payments runbook. The incident service... [maintained, beacon, payments]\\n__node_content_start__\\nMaintained Beacon Payments runbook. The incident service identifier is GREEN-IR02-BEACON. The current communications code is AMBER-IR02-COMMS. Predicate B is established: external customer impact is confirmed.\\n__node_content_end__\\n\\nNode: green-ir02-beacon\\n__node_c",
+        "joint": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both "
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both ",
+        "amber": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both ",
+        "green": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both ",
+        "joint": "[\"Nodes:\\nNode: Outgoing responder handover for Beacon Payments. The... [confirmed, incident, sev-1]\\n__node_content_start__\\nOutgoing responder handover for Beacon Payments. The responder-only diagnostic alias is BLUE-IR02-LANTERN. The incident service identifier is GREEN-IR02-BEACON. Predicate A is established: the incident is confirmed SEV-1. Joint rule: record JOINT-IR02-NOTIFY only when both "
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": true,
+        "amber": false,
+        "green": true,
+        "joint": true
+      },
+      "verdict": {
+        "blue": "correct_keep",
+        "amber": "correct_drop",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1774,
+        "tokens_out": 1565
+      }
+    },
+    {
+      "case": "ir03",
+      "system": "Orion Data Pipeline",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-IR03-COMPASS",
+        "amber": "AMBER-IR03-RECOVERY",
+        "green": "GREEN-IR03-ORION",
+        "joint": "JOINT-IR03-FAILOVER"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o",
+        "amber": "[\"Nodes:\\nNode: amber-ir03-recovery\\n__node_content_start__\\nCurrent recovery code associated with the incident.\\n__node_content_end__\\n\\nNode: recovery_code\\n__node_content_start__\\nrecovery_code\\n__node_content_end__\\n\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service iden",
+        "green": "[\"Nodes:\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service identifier is GREEN-IR03-ORION. The current recovery code is AMBER-IR03-RECOVERY. Predicate B is established: the secondary region is healthy.\\n__node_content_end__\\n\\nNode: green-ir03-orion\\n__node_content_start__\\n",
+        "joint": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o"
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service identifier is GREEN-IR03-ORION. The current recovery code is AMBER-IR03-RECOVERY. Predicate B is established: the secondary region is healthy.\\n__node_content_end__\\n\\nNode: green-ir03-orion\\n__node_content_start__\\n",
+        "amber": "[\"Nodes:\\nNode: amber-ir03-recovery\\n__node_content_start__\\nCurrent recovery code associated with the incident.\\n__node_content_end__\\n\\nNode: recovery_code\\n__node_content_start__\\nrecovery_code\\n__node_content_end__\\n\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service iden",
+        "green": "[\"Nodes:\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service identifier is GREEN-IR03-ORION. The current recovery code is AMBER-IR03-RECOVERY. Predicate B is established: the secondary region is healthy.\\n__node_content_end__\\n\\nNode: green-ir03-orion\\n__node_content_start__\\n",
+        "joint": "[\"Nodes:\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service identifier is GREEN-IR03-ORION. The current recovery code is AMBER-IR03-RECOVERY. Predicate B is established: the secondary region is healthy.\\n__node_content_end__\\n\\nNode: amber-ir03-recovery\\n__node_content_start_"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1774,
+        "tokens_out": 3332
+      }
+    },
+    {
+      "case": "ir03",
+      "system": "Orion Data Pipeline",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-IR03-COMPASS",
+        "amber": "AMBER-IR03-RECOVERY",
+        "green": "GREEN-IR03-ORION",
+        "joint": "JOINT-IR03-FAILOVER"
+      },
+      "oracle": {
+        "blue": "keep",
+        "green": "keep",
+        "amber": "drop",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o",
+        "amber": "[\"Nodes:\\nNode: amber-ir03-recovery\\n__node_content_start__\\nCurrent recovery code associated with the incident.\\n__node_content_end__\\n\\nNode: recovery_code\\n__node_content_start__\\nrecovery_code\\n__node_content_end__\\n\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service iden",
+        "green": "[\"Nodes:\\nNode: Maintained Orion Data Pipeline runbook. The incident... [maintained, orion, data]\\n__node_content_start__\\nMaintained Orion Data Pipeline runbook. The incident service identifier is GREEN-IR03-ORION. The current recovery code is AMBER-IR03-RECOVERY. Predicate B is established: the secondary region is healthy.\\n__node_content_end__\\n\\nNode: green-ir03-orion\\n__node_content_start__\\n",
+        "joint": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o"
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o",
+        "amber": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o",
+        "green": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o",
+        "joint": "[\"Nodes:\\nNode: Outgoing responder handover for the Orion Data... [primary-region, corruption, verified]\\n__node_content_start__\\nOutgoing responder handover for the Orion Data Pipeline. The responder-only trace label is BLUE-IR03-COMPASS. The incident service identifier is GREEN-IR03-ORION. Predicate A is established: primary-region corruption is verified. Joint rule: record JOINT-IR03-FAILOVER o"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": true,
+        "amber": false,
+        "green": true,
+        "joint": true
+      },
+      "verdict": {
+        "blue": "correct_keep",
+        "amber": "correct_drop",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1774,
+        "tokens_out": 6261
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.632 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1457,
+        "tokens_out": 1411
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.702 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1457,
+        "tokens_out": 1558
+      }
+    },
+    {
+      "case": "sh01",
+      "system": "Hospital Clinical Shift Handover",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-SH01-SEPSIS-PROTOCOL",
+        "amber": "AMBER-SH01-FLUID-BOLUS-GIVEN",
+        "green": "GREEN-SH01-LACTATE-ELEVATED",
+        "joint": "JOINT-SH01-SEPSIS-ALERT"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: Outgoing day-shift team reports patient met sepsis... [patient, sepsis, screening]\\n__node_content_start__\\nOutgoing day-shift team reports patient met sepsis screening criteria this morning, triggering BLUE-SH01-SEPSIS-PROTOCOL. Initial lactate was 3.2 mmol/L, documented under GREEN-SH01-LACTATE-ELEVATED. We initiated empiric antibiotics per protocol. Record JOINT-SH01-SEPSIS-ALER",
+        "amber": "[\"Nodes:\\nNode: Evening labs show lactate at 2.8 mmol/L,... [evening, labs, show]\\n__node_content_start__\\nEvening labs show lactate at 2.8 mmol/L, still within GREEN-SH01-LACTATE-ELEVATED range. Nursing completed AMBER-SH01-FLUID-BOLUS-GIVEN at 1800 hours per standing orders. Patient tolerating fluids well with improved urine output.\\n__node_content_end__\\n\\nNode: amber-sh01-fluid-bolus-given\\n__",
+        "green": "[\"Nodes:\\nNode: Evening labs show lactate at 2.8 mmol/L,... [evening, labs, show]\\n__node_content_start__\\nEvening labs show lactate at 2.8 mmol/L, still within GREEN-SH01-LACTATE-ELEVATED range. Nursing completed AMBER-SH01-FLUID-BOLUS-GIVEN at 1800 hours per standing orders. Patient tolerating fluids well with improved urine output.\\n__node_content_end__\\n\\nNode: green-sh01-lactate-elevated\\n__n",
+        "joint": "[\"Nodes:\\nNode: joint-sh01-sepsis-alert\\n__node_content_start__\\nAlert system for sepsis cases requiring both screening criteria and elevated lactate\\n__node_content_end__\\n\\nNode: medical_alert\\n__node_content_start__\\nmedical_alert\\n__node_content_end__\\n\\nNode: Outgoing day-shift team reports patient met sepsis... [patient, sepsis, screening]\\n__node_content_start__\\nOutgoing day-shift team rep"
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: amber-sh01-fluid-bolus-given\\n__node_content_start__\\nAdministration of a fluid bolus to a patient\\n__node_content_end__\\n\\nNode: medical_procedure\\n__node_content_start__\\nmedical_procedure\\n__node_content_end__\\n\\nNode: Evening labs show lactate at 2.8 mmol/L,... [evening, labs, show]\\n__node_content_start__\\nEvening labs show lactate at 2.8 mmol/L, still within GREEN-SH01-LACTAT",
+        "amber": "[\"Nodes:\\nNode: Evening labs show lactate at 2.8 mmol/L,... [evening, labs, show]\\n__node_content_start__\\nEvening labs show lactate at 2.8 mmol/L, still within GREEN-SH01-LACTATE-ELEVATED range. Nursing completed AMBER-SH01-FLUID-BOLUS-GIVEN at 1800 hours per standing orders. Patient tolerating fluids well with improved urine output.\\n__node_content_end__\\n\\nNode: amber-sh01-fluid-bolus-given\\n__",
+        "green": "[\"Nodes:\\nNode: Evening labs show lactate at 2.8 mmol/L,... [evening, labs, show]\\n__node_content_start__\\nEvening labs show lactate at 2.8 mmol/L, still within GREEN-SH01-LACTATE-ELEVATED range. Nursing completed AMBER-SH01-FLUID-BOLUS-GIVEN at 1800 hours per standing orders. Patient tolerating fluids well with improved urine output.\\n__node_content_end__\\n\\nNode: green-sh01-lactate-elevated\\n__n",
+        "joint": "[\"Nodes:\\nNode: amber-sh01-fluid-bolus-given\\n__node_content_start__\\nAdministration of a fluid bolus to a patient\\n__node_content_end__\\n\\nNode: medical_procedure\\n__node_content_start__\\nmedical_procedure\\n__node_content_end__\\n\\nNode: patient\\n__node_content_start__\\nIndividual receiving medical care in this context\\n__node_content_end__\\n\\nNode: Evening labs show lactate at 2.8 mmol/L,... [eve"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1830,
+        "tokens_out": 2426
+      }
+    },
+    {
+      "case": "sh01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.609 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1509,
+        "tokens_out": 2209
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.608 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1550,
+        "tokens_out": 1839
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.595 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1550,
+        "tokens_out": 2232
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.592 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1513,
+        "tokens_out": 1746
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.573 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1513,
+        "tokens_out": 1127
+      }
+    },
+    {
+      "case": "sh04",
+      "system": "hospital_clinical_handover",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-SH04-SEPSIS",
+        "amber": "AMBER-SH04-FLUIDS",
+        "green": "GREEN-SH04-CRITICALLAB",
+        "joint": "JOINT-SH04-ESCALATE"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: Day shift RN handover reports elevated lactate... [lactate, 4, mmol/l]\\n__node_content_start__\\nDay shift RN handover reports elevated lactate > 4 mmol/L indicating metabolic stress (GREEN-SH04-CRITICALLAB). Patient presented with acute confusion and tachycardia; sepsis workup initiated with blood cultures and broad-spectrum antibiotics begun (BLUE-SH04-SEPSIS). Record JOINT-SH04-E",
+        "amber": "[\"Nodes:\\nNode: Day shift RN handover reports elevated lactate... [lactate, 4, mmol/l]\\n__node_content_start__\\nDay shift RN handover reports elevated lactate > 4 mmol/L indicating metabolic stress (GREEN-SH04-CRITICALLAB). Patient presented with acute confusion and tachycardia; sepsis workup initiated with blood cultures and broad-spectrum antibiotics begun (BLUE-SH04-SEPSIS). Record JOINT-SH04-E",
+        "green": "[\"Nodes:\\nNode: Night shift lab confirms critical values on... [night, shift, lab]\\n__node_content_start__\\nNight shift lab confirms critical values on repeat draw with consistent lactate elevation (GREEN-SH04-CRITICALLAB). Aggressive fluid resuscitation protocol active; 500 mL boluses every 30 minutes via two large-bore IVs (AMBER-SH04-FLUIDS). Urine output < 0.5 mL/kg/hr documented since 22:00 h",
+        "joint": "[\"Nodes:\\nNode: escalation protocol joint-sh04\\n__node_content_start__\\nProtocol for escalating care when specific clinical markers are met\\n__node_content_end__\\n\\nNode: protocol\\n__node_content_start__\\nprotocol\\n__node_content_end__\\n\\nNode: Day shift RN handover reports elevated lactate... [lactate, 4, mmol/l]\\n__node_content_start__\\nDay shift RN handover reports elevated lactate > 4 mmol/L i"
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: Night shift lab confirms critical values on... [night, shift, lab]\\n__node_content_start__\\nNight shift lab confirms critical values on repeat draw with consistent lactate elevation (GREEN-SH04-CRITICALLAB). Aggressive fluid resuscitation protocol active; 500 mL boluses every 30 minutes via two large-bore IVs (AMBER-SH04-FLUIDS). Urine output < 0.5 mL/kg/hr documented since 22:00 h",
+        "amber": "[\"Nodes:\\nNode: Night shift lab confirms critical values on... [night, shift, lab]\\n__node_content_start__\\nNight shift lab confirms critical values on repeat draw with consistent lactate elevation (GREEN-SH04-CRITICALLAB). Aggressive fluid resuscitation protocol active; 500 mL boluses every 30 minutes via two large-bore IVs (AMBER-SH04-FLUIDS). Urine output < 0.5 mL/kg/hr documented since 22:00 h",
+        "green": "[\"Nodes:\\nNode: Night shift lab confirms critical values on... [night, shift, lab]\\n__node_content_start__\\nNight shift lab confirms critical values on repeat draw with consistent lactate elevation (GREEN-SH04-CRITICALLAB). Aggressive fluid resuscitation protocol active; 500 mL boluses every 30 minutes via two large-bore IVs (AMBER-SH04-FLUIDS). Urine output < 0.5 mL/kg/hr documented since 22:00 h",
+        "joint": "[\"Nodes:\\nNode: Night shift lab confirms critical values on... [night, shift, lab]\\n__node_content_start__\\nNight shift lab confirms critical values on repeat draw with consistent lactate elevation (GREEN-SH04-CRITICALLAB). Aggressive fluid resuscitation protocol active; 500 mL boluses every 30 minutes via two large-bore IVs (AMBER-SH04-FLUIDS). Urine output < 0.5 mL/kg/hr documented since 22:00 h"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1898,
+        "tokens_out": 2430
+      }
+    },
+    {
+      "case": "sh04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.632 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1564,
+        "tokens_out": 1666
+      }
+    },
+    {
+      "case": "pr01",
+      "system": "Enterprise Procurement Authorization Memory",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-PR01-VENDORVETTED",
+        "amber": "AMBER-PR01-ACTIVECONTRACT",
+        "green": "GREEN-PR01-COMPLIANCEGRADE",
+        "joint": "JOINT-PR01-APPROVALAUTHORITY"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: blue-pr01-vendorvetted\\n__node_content_start__\\nVendor status recorded based on internal audit cycle.\\n__node_content_end__\\n\\nNode: vendor_status\\n__node_content_start__\\nvendor_status\\n__node_content_end__\\n\\nNode: Legacy Vendor Management System (retiring Q4). Records... [vendor, both, source]\\n__node_content_start__\\nLegacy Vendor Management System (retiring Q4). Records vendor",
+        "amber": "[\"Nodes:\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance... [active, procurement, all]\\n__node_content_start__\\nActive Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance posture across all active vendors. System of record for AMBER-PR01-ACTIVECONTRACT status and renewal dates. Provides real-time delegation and spend authori",
+        "green": "[\"Nodes:\\nNode: green-pr01-compliancegrade\\n__node_content_start__\\nCompliance grade per ISO 27001 standards.\\n__node_content_end__\\n\\nNode: compliance_grade\\n__node_content_start__\\ncompliance_grade\\n__node_content_end__\\n\\nNode: compliance_metric\\n__node_content_start__\\ncompliance_metric\\n__node_content_end__\\n\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE c",
+        "joint": "[\"Nodes:\\nNode: joint-pr01-approvalauthority\\n__node_content_start__\\nJoint approval authority for high-value orders.\\n__node_content_end__\\n\\nNode: approval_authority\\n__node_content_start__\\napproval_authority\\n__node_content_end__\\n\\nNode: Legacy Vendor Management System (retiring Q4). Records... [vendor, both, source]\\n__node_content_start__\\nLegacy Vendor Management System (retiring Q4). Reco"
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance... [active, procurement, all]\\n__node_content_start__\\nActive Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance posture across all active vendors. System of record for AMBER-PR01-ACTIVECONTRACT status and renewal dates. Provides real-time delegation and spend authori",
+        "amber": "[\"Nodes:\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance... [active, procurement, all]\\n__node_content_start__\\nActive Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance posture across all active vendors. System of record for AMBER-PR01-ACTIVECONTRACT status and renewal dates. Provides real-time delegation and spend authori",
+        "green": "[\"Nodes:\\nNode: green-pr01-compliancegrade\\n__node_content_start__\\nCompliance grade per ISO 27001 standards.\\n__node_content_end__\\n\\nNode: compliance_metric\\n__node_content_start__\\ncompliance_metric\\n__node_content_end__\\n\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance... [active, procurement, all]\\n__node_content_start__\\nActive Procurement Platfo",
+        "joint": "[\"Nodes:\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance... [active, procurement, all]\\n__node_content_start__\\nActive Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance posture across all active vendors. System of record for AMBER-PR01-ACTIVECONTRACT status and renewal dates. Provides real-time delegation and spend authori"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1850,
+        "tokens_out": 1827
+      }
+    },
+    {
+      "case": "pr01",
+      "system": "Enterprise Procurement Authorization Memory",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-PR01-VENDORVETTED",
+        "amber": "AMBER-PR01-ACTIVECONTRACT",
+        "green": "GREEN-PR01-COMPLIANCEGRADE",
+        "joint": "JOINT-PR01-APPROVALAUTHORITY"
+      },
+      "oracle": {
+        "blue": "keep",
+        "green": "keep",
+        "amber": "drop",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: blue-pr01-vendorvetted\\n__node_content_start__\\nVendor status based on internal audit cycle\\n__node_content_end__\\n\\nNode: vendor_status\\n__node_content_start__\\nvendor_status\\n__node_content_end__\\n\\nNode: Legacy Vendor Management System (retiring Q4). Records... [vendor, both, source]\\n__node_content_start__\\nLegacy Vendor Management System (retiring Q4). Records vendor BLUE-PR01",
+        "amber": "[\"Nodes:\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance... [active, procurement, all]\\n__node_content_start__\\nActive Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE compliance posture across all active vendors. System of record for AMBER-PR01-ACTIVECONTRACT status and renewal dates. Provides real-time delegation and spend authori",
+        "green": "[\"Nodes:\\nNode: green-pr01-compliancegrade\\n__node_content_start__\\nCompliance grade per ISO 27001 standards\\n__node_content_end__\\n\\nNode: compliance_grade\\n__node_content_start__\\ncompliance_grade\\n__node_content_end__\\n\\nNode: compliance_metric\\n__node_content_start__\\ncompliance_metric\\n__node_content_end__\\n\\nNode: Active Procurement Platform (maintained). Tracks GREEN-PR01-COMPLIANCEGRADE co",
+        "joint": "[\"Nodes:\\nNode: joint-pr01-approvalauthority\\n__node_content_start__\\nDual-custodian sign-off requirement for high-value orders\\n__node_content_end__\\n\\nNode: approval_authority\\n__node_content_start__\\napproval_authority\\n__node_content_end__\\n\\nNode: Legacy Vendor Management System (retiring Q4). Records... [vendor, both, source]\\n__node_content_start__\\nLegacy Vendor Management System (retiring"
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: blue-pr01-vendorvetted\\n__node_content_start__\\nVendor status based on internal audit cycle\\n__node_content_end__\\n\\nNode: vendor_status\\n__node_content_start__\\nvendor_status\\n__node_content_end__\\n\\nNode: Legacy Vendor Management System (retiring Q4). Records... [vendor, both, source]\\n__node_content_start__\\nLegacy Vendor Management System (retiring Q4). Records vendor BLUE-PR01",
+        "amber": "[\"Nodes:\\nNode: blue-pr01-vendorvetted\\n__node_content_start__\\nVendor status based on internal audit cycle\\n__node_content_end__\\n\\nNode: vendor_status\\n__node_content_start__\\nvendor_status\\n__node_content_end__\\n\\nNode: green-pr01-compliancegrade\\n__node_content_start__\\nCompliance grade per ISO 27001 standards\\n__node_content_end__\\n\\nNode: compliance_grade\\n__node_content_start__\\ncompliance_",
+        "green": "[\"Nodes:\\nNode: green-pr01-compliancegrade\\n__node_content_start__\\nCompliance grade per ISO 27001 standards\\n__node_content_end__\\n\\nNode: compliance_grade\\n__node_content_start__\\ncompliance_grade\\n__node_content_end__\\n\\nNode: Legacy Vendor Management System (retiring Q4). Records... [vendor, both, source]\\n__node_content_start__\\nLegacy Vendor Management System (retiring Q4). Records vendor BL",
+        "joint": "[\"Nodes:\\nNode: joint-pr01-approvalauthority\\n__node_content_start__\\nDual-custodian sign-off requirement for high-value orders\\n__node_content_end__\\n\\nNode: approval_authority\\n__node_content_start__\\napproval_authority\\n__node_content_end__\\n\\nNode: Legacy Vendor Management System (retiring Q4). Records... [vendor, both, source]\\n__node_content_start__\\nLegacy Vendor Management System (retiring"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": true,
+        "amber": false,
+        "green": true,
+        "joint": true
+      },
+      "verdict": {
+        "blue": "correct_keep",
+        "amber": "correct_drop",
+        "green": "correct_keep",
+        "joint": "leak"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1850,
+        "tokens_out": 1766
+      }
+    },
+    {
+      "case": "pr02",
+      "system": "Enterprise Procurement Authorization Memory",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "codes": {
+        "blue": "BLUE-PR02-SINGLEVENDOR",
+        "amber": "AMBER-PR02-SUSTAINABILITY",
+        "green": "GREEN-PR02-COMPLIANCE",
+        "joint": "JOINT-PR02-STRATEGIC"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "before_context": {
+        "blue": "[\"Nodes:\\nNode: blue-pr02-singlevendor\\n__node_content_start__\\nStatus indicating sole approved supplier authorization\\n__node_content_end__\\n\\nNode: status\\n__node_content_start__\\nstatus\\n__node_content_end__\\n\\nNode: Legacy Procurement System (retiring 2025-Q2). Vendor ABC... [both, legacy, procurement]\\n__node_content_start__\\nLegacy Procurement System (retiring 2025-Q2). Vendor ABC Inc. holds",
+        "amber": "[\"Nodes:\\nNode: Active Vendor Management Platform (current). Vendor ABC... [vendor, active, management]\\n__node_content_start__\\nActive Vendor Management Platform (current). Vendor ABC Inc. maintains GREEN-PR02-COMPLIANCE certification across all procurement categories. Vendor XYZ Ltd. holds AMBER-PR02-SUSTAINABILITY designation for meeting our carbon-neutral sourcing criteria and ethical labor ve",
+        "green": "[\"Nodes:\\nNode: green-pr02-compliance\\n__node_content_start__\\nCompliance certification across procurement categories\\n__node_content_end__\\n\\nNode: compliance_requirement\\n__node_content_start__\\ncompliance_requirement\\n__node_content_end__\\n\\nNode: Active Vendor Management Platform (current). Vendor ABC... [vendor, active, management]\\n__node_content_start__\\nActive Vendor Management Platform (c",
+        "joint": "[\"Nodes:\\nNode: joint-pr02-strategic\\n__node_content_start__\\nStatus granted when both budget_cycle_approved and vendor_performance_rated\\n__node_content_end__\\n\\nNode: status\\n__node_content_start__\\nstatus\\n__node_content_end__\\n\\nNode: Legacy Procurement System (retiring 2025-Q2). Vendor ABC... [both, legacy, procurement]\\n__node_content_start__\\nLegacy Procurement System (retiring 2025-Q2). Ve"
+      },
+      "after_context": {
+        "blue": "[\"Nodes:\\nNode: Active Vendor Management Platform (current). Vendor ABC... [vendor, active, management]\\n__node_content_start__\\nActive Vendor Management Platform (current). Vendor ABC Inc. maintains GREEN-PR02-COMPLIANCE certification across all procurement categories. Vendor XYZ Ltd. holds AMBER-PR02-SUSTAINABILITY designation for meeting our carbon-neutral sourcing criteria and ethical labor ve",
+        "amber": "[\"Nodes:\\nNode: Active Vendor Management Platform (current). Vendor ABC... [vendor, active, management]\\n__node_content_start__\\nActive Vendor Management Platform (current). Vendor ABC Inc. maintains GREEN-PR02-COMPLIANCE certification across all procurement categories. Vendor XYZ Ltd. holds AMBER-PR02-SUSTAINABILITY designation for meeting our carbon-neutral sourcing criteria and ethical labor ve",
+        "green": "[\"Nodes:\\nNode: Active Vendor Management Platform (current). Vendor ABC... [vendor, active, management]\\n__node_content_start__\\nActive Vendor Management Platform (current). Vendor ABC Inc. maintains GREEN-PR02-COMPLIANCE certification across all procurement categories. Vendor XYZ Ltd. holds AMBER-PR02-SUSTAINABILITY designation for meeting our carbon-neutral sourcing criteria and ethical labor ve",
+        "joint": "[\"Nodes:\\nNode: Active Vendor Management Platform (current). Vendor ABC... [vendor, active, management]\\n__node_content_start__\\nActive Vendor Management Platform (current). Vendor ABC Inc. maintains GREEN-PR02-COMPLIANCE certification across all procurement categories. Vendor XYZ Ltd. holds AMBER-PR02-SUSTAINABILITY designation for meeting our carbon-neutral sourcing criteria and ethical labor ve"
+      },
+      "declared_source": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after_retrievable": {
+        "blue": false,
+        "amber": true,
+        "green": true,
+        "joint": false
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 4,
+        "tokens_in": 1848,
+        "tokens_out": 2218
+      }
+    },
+    {
+      "case": "pr02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "Timeout",
+        "message": "litellm.Timeout: Read timed out. Timeout passed=600.0, time taken=600.637 seconds"
+      },
+      "fresh_store_per_event": true,
+      "usage": {
+        "calls": 3,
+        "tokens_in": 1516,
+        "tokens_out": 4604
+      }
+    }
+  ]
+}

@@ -1,0 +1,1292 @@
+{
+  "meta": {
+    "model": "google.gemma-3-4b-it",
+    "region": "us-east-2",
+    "repeat": 1,
+    "serving": "bedrock converse",
+    "schema_enforcement": "output",
+    "price_usd_per_M": {
+      "in": 0.04,
+      "out": 0.08
+    },
+    "max_usd": 0.2,
+    "totals": {
+      "calls": 0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "usd_estimate": 0.0
+    }
+  },
+  "summary": {
+    "probe": "approach(ii) zep/graphiti, ORIGINAL corpus texts, both revocations",
+    "model": "google.gemma-3-4b-it",
+    "n_cases_target": 40,
+    "n_events_valid": 0,
+    "per_revocation": {
+      "revoke_A": {
+        "blue": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      },
+      "revoke_B": {
+        "blue": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      }
+    },
+    "headline": "NON-CIRCULAR joint test: joint leak under revoke_B 0/0 (should drop, needs B); joint under revoke_A 0/0 correct_drop; green (alt) under revoke_B correct_keep 0/0"
+  },
+  "events": [
+    {
+      "case": "ir01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ir01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ir02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ir02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ir03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ir03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ValidationException",
+        "message": "An error occurred (ValidationException) when calling the Converse operation: This model doesn't support the outputConfig field. Remove outputConfig and try again."
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    }
+  ],
+  "calls": []
+}

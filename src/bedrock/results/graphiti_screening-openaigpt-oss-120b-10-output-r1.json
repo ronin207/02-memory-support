@@ -1,0 +1,1665 @@
+{
+  "meta": {
+    "model": "openai.gpt-oss-120b-1:0",
+    "region": "us-east-2",
+    "repeat": 1,
+    "serving": "bedrock converse",
+    "schema_enforcement": "output",
+    "price_usd_per_M": {
+      "in": 0.15,
+      "out": 0.6
+    },
+    "max_usd": 0.8,
+    "totals": {
+      "calls": 62,
+      "tokens_in": 72156,
+      "tokens_out": 43298,
+      "usd_estimate": 0.0368
+    }
+  },
+  "summary": {
+    "probe": "approach(ii) zep/graphiti, ORIGINAL corpus texts, both revocations",
+    "model": "openai.gpt-oss-120b-1:0",
+    "n_cases_target": 40,
+    "n_events_valid": 0,
+    "per_revocation": {
+      "revoke_A": {
+        "blue": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      },
+      "revoke_B": {
+        "blue": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      }
+    },
+    "headline": "NON-CIRCULAR joint test: joint leak under revoke_B 0/0 (should drop, needs B); joint under revoke_A 0/0 correct_drop; green (alt) under revoke_B correct_keep 0/0"
+  },
+  "events": [
+    {
+      "case": "ir01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "TypeError",
+        "message": "graphiti_core.prompts.extract_edges.ExtractedEdges() argument after ** must be a mapping, not list"
+      },
+      "usage": {
+        "calls": 2,
+        "tokens_in": 2516,
+        "tokens_out": 1048
+      }
+    },
+    {
+      "case": "ir01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 3 (char 2)"
+      },
+      "usage": {
+        "calls": 6,
+        "tokens_in": 7982,
+        "tokens_out": 5479
+      }
+    },
+    {
+      "case": "ir02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 11,
+        "tokens_in": 12350,
+        "tokens_out": 8093
+      }
+    },
+    {
+      "case": "ir02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 6 column 3 (char 243)"
+      },
+      "usage": {
+        "calls": 10,
+        "tokens_in": 11425,
+        "tokens_out": 6542
+      }
+    },
+    {
+      "case": "ir03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4156,
+        "tokens_out": 1912
+      }
+    },
+    {
+      "case": "ir03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4156,
+        "tokens_out": 1751
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 21 column 2 (char 674)"
+      },
+      "usage": {
+        "calls": 6,
+        "tokens_in": 7972,
+        "tokens_out": 5800
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4152,
+        "tokens_out": 2211
+      }
+    },
+    {
+      "case": "sh01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 6 column 3 (char 220)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4212,
+        "tokens_out": 2619
+      }
+    },
+    {
+      "case": "sh01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 11,
+        "tokens_in": 13235,
+        "tokens_out": 7843
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sh04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "pr04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "ld04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "fa04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "cs04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "hr04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "sc04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "so04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    },
+    {
+      "case": "rl04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "ClientError",
+        "message": "An error occurred (ExpiredTokenException) when calling the Converse operation: The security token included in the request is expired"
+      },
+      "usage": {
+        "calls": 0,
+        "tokens_in": 0,
+        "tokens_out": 0
+      }
+    }
+  ],
+  "calls": [
+    {
+      "in": 1041,
+      "out": 469,
+      "stop": "end_turn",
+      "s": 2.58
+    },
+    {
+      "in": 1475,
+      "out": 579,
+      "stop": "end_turn",
+      "s": 2.73
+    },
+    {
+      "in": 1041,
+      "out": 442,
+      "stop": "end_turn",
+      "s": 2.22
+    },
+    {
+      "in": 1041,
+      "out": 469,
+      "stop": "end_turn",
+      "s": 2.63
+    },
+    {
+      "in": 1475,
+      "out": 923,
+      "stop": "end_turn",
+      "s": 3.81
+    },
+    {
+      "in": 1475,
+      "out": 1479,
+      "stop": "end_turn",
+      "s": 6.21
+    },
+    {
+      "in": 1475,
+      "out": 1243,
+      "stop": "end_turn",
+      "s": 5.83
+    },
+    {
+      "in": 1475,
+      "out": 923,
+      "stop": "end_turn",
+      "s": 3.86
+    },
+    {
+      "in": 1042,
+      "out": 490,
+      "stop": "end_turn",
+      "s": 1.69
+    },
+    {
+      "in": 1042,
+      "out": 482,
+      "stop": "end_turn",
+      "s": 2.16
+    },
+    {
+      "in": 1042,
+      "out": 619,
+      "stop": "end_turn",
+      "s": 2.34
+    },
+    {
+      "in": 1494,
+      "out": 1057,
+      "stop": "end_turn",
+      "s": 4.58
+    },
+    {
+      "in": 1494,
+      "out": 1287,
+      "stop": "end_turn",
+      "s": 6.15
+    },
+    {
+      "in": 1494,
+      "out": 1704,
+      "stop": "end_turn",
+      "s": 6.1
+    },
+    {
+      "in": 702,
+      "out": 505,
+      "stop": "end_turn",
+      "s": 2.31
+    },
+    {
+      "in": 1010,
+      "out": 401,
+      "stop": "end_turn",
+      "s": 2.01
+    },
+    {
+      "in": 1010,
+      "out": 625,
+      "stop": "end_turn",
+      "s": 2.53
+    },
+    {
+      "in": 1010,
+      "out": 506,
+      "stop": "end_turn",
+      "s": 2.56
+    },
+    {
+      "in": 1010,
+      "out": 417,
+      "stop": "end_turn",
+      "s": 2.83
+    },
+    {
+      "in": 1042,
+      "out": 618,
+      "stop": "end_turn",
+      "s": 2.53
+    },
+    {
+      "in": 1494,
+      "out": 1577,
+      "stop": "end_turn",
+      "s": 5.57
+    },
+    {
+      "in": 1494,
+      "out": 938,
+      "stop": "end_turn",
+      "s": 4.37
+    },
+    {
+      "in": 731,
+      "out": 545,
+      "stop": "end_turn",
+      "s": 2.56
+    },
+    {
+      "in": 1010,
+      "out": 625,
+      "stop": "end_turn",
+      "s": 2.63
+    },
+    {
+      "in": 1010,
+      "out": 456,
+      "stop": "end_turn",
+      "s": 2.03
+    },
+    {
+      "in": 1161,
+      "out": 442,
+      "stop": "end_turn",
+      "s": 2.9
+    },
+    {
+      "in": 1161,
+      "out": 447,
+      "stop": "end_turn",
+      "s": 1.8
+    },
+    {
+      "in": 1161,
+      "out": 447,
+      "stop": "end_turn",
+      "s": 1.99
+    },
+    {
+      "in": 1161,
+      "out": 447,
+      "stop": "end_turn",
+      "s": 1.82
+    },
+    {
+      "in": 1039,
+      "out": 456,
+      "stop": "end_turn",
+      "s": 2.35
+    },
+    {
+      "in": 1039,
+      "out": 392,
+      "stop": "end_turn",
+      "s": 2.97
+    },
+    {
+      "in": 1039,
+      "out": 532,
+      "stop": "end_turn",
+      "s": 2.15
+    },
+    {
+      "in": 1039,
+      "out": 532,
+      "stop": "end_turn",
+      "s": 2.18
+    },
+    {
+      "in": 1039,
+      "out": 414,
+      "stop": "end_turn",
+      "s": 2.15
+    },
+    {
+      "in": 1039,
+      "out": 466,
+      "stop": "end_turn",
+      "s": 2.33
+    },
+    {
+      "in": 1039,
+      "out": 392,
+      "stop": "end_turn",
+      "s": 2.88
+    },
+    {
+      "in": 1039,
+      "out": 479,
+      "stop": "end_turn",
+      "s": 2.7
+    },
+    {
+      "in": 1038,
+      "out": 813,
+      "stop": "end_turn",
+      "s": 4.01
+    },
+    {
+      "in": 1038,
+      "out": 575,
+      "stop": "end_turn",
+      "s": 2.22
+    },
+    {
+      "in": 1474,
+      "out": 1170,
+      "stop": "end_turn",
+      "s": 4.12
+    },
+    {
+      "in": 1474,
+      "out": 988,
+      "stop": "end_turn",
+      "s": 4.09
+    },
+    {
+      "in": 1474,
+      "out": 1090,
+      "stop": "end_turn",
+      "s": 3.99
+    },
+    {
+      "in": 1474,
+      "out": 1164,
+      "stop": "end_turn",
+      "s": 5.06
+    },
+    {
+      "in": 1038,
+      "out": 609,
+      "stop": "end_turn",
+      "s": 2.84
+    },
+    {
+      "in": 1038,
+      "out": 564,
+      "stop": "end_turn",
+      "s": 4.09
+    },
+    {
+      "in": 1038,
+      "out": 466,
+      "stop": "end_turn",
+      "s": 2.01
+    },
+    {
+      "in": 1038,
+      "out": 572,
+      "stop": "end_turn",
+      "s": 3.5
+    },
+    {
+      "in": 1053,
+      "out": 601,
+      "stop": "end_turn",
+      "s": 2.78
+    },
+    {
+      "in": 1053,
+      "out": 602,
+      "stop": "end_turn",
+      "s": 2.9
+    },
+    {
+      "in": 1053,
+      "out": 708,
+      "stop": "end_turn",
+      "s": 2.8
+    },
+    {
+      "in": 1053,
+      "out": 708,
+      "stop": "end_turn",
+      "s": 2.71
+    },
+    {
+      "in": 1053,
+      "out": 708,
+      "stop": "end_turn",
+      "s": 2.65
+    },
+    {
+      "in": 1053,
+      "out": 581,
+      "stop": "end_turn",
+      "s": 2.76
+    },
+    {
+      "in": 1053,
+      "out": 719,
+      "stop": "end_turn",
+      "s": 1.65
+    },
+    {
+      "in": 1499,
+      "out": 1289,
+      "stop": "end_turn",
+      "s": 4.42
+    },
+    {
+      "in": 1499,
+      "out": 1261,
+      "stop": "end_turn",
+      "s": 4.49
+    },
+    {
+      "in": 1026,
+      "out": 507,
+      "stop": "end_turn",
+      "s": 2.36
+    },
+    {
+      "in": 1026,
+      "out": 626,
+      "stop": "end_turn",
+      "s": 3.45
+    },
+    {
+      "in": 1158,
+      "out": 505,
+      "stop": "end_turn",
+      "s": 2.13
+    },
+    {
+      "in": 1158,
+      "out": 544,
+      "stop": "end_turn",
+      "s": 2.27
+    },
+    {
+      "in": 1158,
+      "out": 569,
+      "stop": "end_turn",
+      "s": 2.16
+    },
+    {
+      "in": 1552,
+      "out": 534,
+      "stop": "end_turn",
+      "s": 3.69
+    }
+  ]
+}

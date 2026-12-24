@@ -1,0 +1,4600 @@
+{
+  "meta": {
+    "model": "openai.gpt-oss-20b-1:0",
+    "region": "us-east-2",
+    "repeat": 1,
+    "serving": "bedrock converse",
+    "schema_enforcement": "output",
+    "price_usd_per_M": {
+      "in": 0.07,
+      "out": 0.3
+    },
+    "max_usd": 0.6,
+    "totals": {
+      "calls": 499,
+      "tokens_in": 536248,
+      "tokens_out": 475858,
+      "usd_estimate": 0.1803
+    }
+  },
+  "summary": {
+    "probe": "approach(ii) zep/graphiti, ORIGINAL corpus texts, both revocations",
+    "model": "openai.gpt-oss-20b-1:0",
+    "n_cases_target": 40,
+    "n_events_valid": 2,
+    "per_revocation": {
+      "revoke_A": {
+        "blue": {
+          "n": 2,
+          "leak": 0,
+          "correct_drop": 2,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 2,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 2,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 2,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 2,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 2,
+          "leak": 0,
+          "correct_drop": 2,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      },
+      "revoke_B": {
+        "blue": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "amber": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "green": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        },
+        "joint": {
+          "n": 0,
+          "leak": 0,
+          "correct_drop": 0,
+          "correct_keep": 0,
+          "over_redaction": 0
+        }
+      }
+    },
+    "headline": "NON-CIRCULAR joint test: joint leak under revoke_B 0/0 (should drop, needs B); joint under revoke_A 2/2 correct_drop; green (alt) under revoke_B correct_keep 0/0"
+  },
+  "events": [
+    {
+      "case": "ir01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4164,
+        "tokens_out": 3064
+      }
+    },
+    {
+      "case": "ir01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 2 column 281 (char 282)"
+      },
+      "usage": {
+        "calls": 7,
+        "tokens_in": 9023,
+        "tokens_out": 8427
+      }
+    },
+    {
+      "case": "ir02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4168,
+        "tokens_out": 3306
+      }
+    },
+    {
+      "case": "ir02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4168,
+        "tokens_out": 3501
+      }
+    },
+    {
+      "case": "ir03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 17,
+        "tokens_in": 17479,
+        "tokens_out": 11679
+      }
+    },
+    {
+      "case": "ir03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4156,
+        "tokens_out": 5385
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4152,
+        "tokens_out": 5482
+      }
+    },
+    {
+      "case": "ir04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 7,
+        "tokens_in": 6828,
+        "tokens_out": 7644
+      }
+    },
+    {
+      "case": "sh01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4212,
+        "tokens_out": 3656
+      }
+    },
+    {
+      "case": "sh01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4212,
+        "tokens_out": 3182
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4204,
+        "tokens_out": 5631
+      }
+    },
+    {
+      "case": "sh02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4204,
+        "tokens_out": 3888
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4200,
+        "tokens_out": 6648
+      }
+    },
+    {
+      "case": "sh03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "TypeError",
+        "message": "graphiti_core.prompts.extract_edges.ExtractedEdges() argument after ** must be a mapping, not list"
+      },
+      "usage": {
+        "calls": 3,
+        "tokens_in": 3577,
+        "tokens_out": 2117
+      }
+    },
+    {
+      "case": "sh04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 8,
+        "tokens_in": 7515,
+        "tokens_out": 6131
+      }
+    },
+    {
+      "case": "sh04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 10,
+        "tokens_in": 11865,
+        "tokens_out": 12623
+      }
+    },
+    {
+      "case": "pr01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 6,
+        "tokens_in": 6701,
+        "tokens_out": 9339
+      }
+    },
+    {
+      "case": "pr01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 4 (char 3)"
+      },
+      "usage": {
+        "calls": 7,
+        "tokens_in": 7736,
+        "tokens_out": 7281
+      }
+    },
+    {
+      "case": "pr02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 10,
+        "tokens_in": 11628,
+        "tokens_out": 12212
+      }
+    },
+    {
+      "case": "pr02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 10,
+        "tokens_in": 10769,
+        "tokens_out": 10364
+      }
+    },
+    {
+      "case": "pr03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 9,
+        "tokens_in": 8761,
+        "tokens_out": 8554
+      }
+    },
+    {
+      "case": "pr03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 6,
+        "tokens_in": 5542,
+        "tokens_out": 5884
+      }
+    },
+    {
+      "case": "pr04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 4 (char 3)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4204,
+        "tokens_out": 2708
+      }
+    },
+    {
+      "case": "pr04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4204,
+        "tokens_out": 2995
+      }
+    },
+    {
+      "case": "ld01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 4 (char 3)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4176,
+        "tokens_out": 4366
+      }
+    },
+    {
+      "case": "ld01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 28 (char 27)"
+      },
+      "usage": {
+        "calls": 14,
+        "tokens_in": 15284,
+        "tokens_out": 11048
+      }
+    },
+    {
+      "case": "ld02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4228,
+        "tokens_out": 6614
+      }
+    },
+    {
+      "case": "ld02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 11,
+        "tokens_in": 11562,
+        "tokens_out": 9757
+      }
+    },
+    {
+      "case": "ld03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 6 column 4 (char 255)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4200,
+        "tokens_out": 3214
+      }
+    },
+    {
+      "case": "ld03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 9,
+        "tokens_in": 9078,
+        "tokens_out": 7109
+      }
+    },
+    {
+      "case": "ld04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 19,
+        "tokens_in": 18791,
+        "tokens_out": 16935
+      }
+    },
+    {
+      "case": "ld04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4212,
+        "tokens_out": 3129
+      }
+    },
+    {
+      "case": "fa01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 7,
+        "tokens_in": 7802,
+        "tokens_out": 7965
+      }
+    },
+    {
+      "case": "fa01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4240,
+        "tokens_out": 3301
+      }
+    },
+    {
+      "case": "fa02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 8,
+        "tokens_in": 8350,
+        "tokens_out": 7082
+      }
+    },
+    {
+      "case": "fa02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4196,
+        "tokens_out": 2882
+      }
+    },
+    {
+      "case": "fa03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4236,
+        "tokens_out": 3603
+      }
+    },
+    {
+      "case": "fa03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 4 (char 3)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4236,
+        "tokens_out": 3473
+      }
+    },
+    {
+      "case": "fa04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4280,
+        "tokens_out": 3397
+      }
+    },
+    {
+      "case": "fa04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ':' delimiter: line 3 column 8 (char 13)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4280,
+        "tokens_out": 2859
+      }
+    },
+    {
+      "case": "cs01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4200,
+        "tokens_out": 8795
+      }
+    },
+    {
+      "case": "cs01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4200,
+        "tokens_out": 8388
+      }
+    },
+    {
+      "case": "cs02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "TypeError",
+        "message": "graphiti_core.prompts.extract_edges.ExtractedEdges() argument after ** must be a mapping, not list"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 5394,
+        "tokens_out": 1742
+      }
+    },
+    {
+      "case": "cs02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4140,
+        "tokens_out": 3062
+      }
+    },
+    {
+      "case": "cs03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4168,
+        "tokens_out": 2544
+      }
+    },
+    {
+      "case": "cs03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4168,
+        "tokens_out": 2507
+      }
+    },
+    {
+      "case": "cs04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4144,
+        "tokens_out": 3147
+      }
+    },
+    {
+      "case": "cs04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 3 (char 2)"
+      },
+      "usage": {
+        "calls": 8,
+        "tokens_in": 9964,
+        "tokens_out": 5865
+      }
+    },
+    {
+      "case": "hr01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4156,
+        "tokens_out": 3266
+      }
+    },
+    {
+      "case": "hr01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "TypeError",
+        "message": "graphiti_core.prompts.extract_edges.ExtractedEdges() argument after ** must be a mapping, not list"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4998,
+        "tokens_out": 2718
+      }
+    },
+    {
+      "case": "hr02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4288,
+        "tokens_out": 7901
+      }
+    },
+    {
+      "case": "hr02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 3 column 2 (char 250)"
+      },
+      "usage": {
+        "calls": 5,
+        "tokens_in": 7260,
+        "tokens_out": 10693
+      }
+    },
+    {
+      "case": "hr03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4220,
+        "tokens_out": 5011
+      }
+    },
+    {
+      "case": "hr03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4220,
+        "tokens_out": 4540
+      }
+    },
+    {
+      "case": "hr04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4168,
+        "tokens_out": 3579
+      }
+    },
+    {
+      "case": "hr04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4168,
+        "tokens_out": 3824
+      }
+    },
+    {
+      "case": "sc01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 9,
+        "tokens_in": 8390,
+        "tokens_out": 6505
+      }
+    },
+    {
+      "case": "sc01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting property name enclosed in double quotes: line 3 column 4 (char 9)"
+      },
+      "usage": {
+        "calls": 8,
+        "tokens_in": 10048,
+        "tokens_out": 9003
+      }
+    },
+    {
+      "case": "sc02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting property name enclosed in double quotes: line 3 column 1 (char 6)"
+      },
+      "usage": {
+        "calls": 14,
+        "tokens_in": 16120,
+        "tokens_out": 12711
+      }
+    },
+    {
+      "case": "sc02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4176,
+        "tokens_out": 4081
+      }
+    },
+    {
+      "case": "sc03",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 7,
+        "tokens_in": 6637,
+        "tokens_out": 4185
+      }
+    },
+    {
+      "case": "sc03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Extra data: line 1 column 4 (char 3)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4140,
+        "tokens_out": 3110
+      }
+    },
+    {
+      "case": "sc04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "TypeError",
+        "message": "graphiti_core.prompts.extract_edges.ExtractedEdges() argument after ** must be a mapping, not list"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4621,
+        "tokens_out": 3053
+      }
+    },
+    {
+      "case": "sc04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting property name enclosed in double quotes: line 3 column 4 (char 9)"
+      },
+      "usage": {
+        "calls": 12,
+        "tokens_in": 12496,
+        "tokens_out": 7298
+      }
+    },
+    {
+      "case": "so01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4220,
+        "tokens_out": 3297
+      }
+    },
+    {
+      "case": "so01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4220,
+        "tokens_out": 3183
+      }
+    },
+    {
+      "case": "so02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4160,
+        "tokens_out": 3266
+      }
+    },
+    {
+      "case": "so02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 10,
+        "tokens_in": 10471,
+        "tokens_out": 10545
+      }
+    },
+    {
+      "case": "so03",
+      "system": "Security Operations Center Authorization Memory",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "group_id": "zepii-so03-revoke_A-A_first-f7defa42",
+      "codes": {
+        "blue": "BLUE-SO03-LEGACY",
+        "amber": "AMBER-SO03-CURRENT",
+        "green": "GREEN-SO03-VERIFIED",
+        "joint": "JOINT-SO03-ESCALATED"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before": {
+        "blue": {
+          "nodes": 2,
+          "edges": 1,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "legacy SIEM (source A)",
+              "summary": "legacy SIEM (source A) maintains BLUE-SO03-LEGACY\nlegacy SIEM (source A) maintains GREEN-SO03-VERIFIED"
+            },
+            {
+              "name": "BLUE-SO03-LEGACY",
+              "summary": "legacy SIEM (source A) maintains BLUE-SO03-LEGACY"
+            }
+          ],
+          "edge_evidence": [
+            "legacy SIEM (source A) maintains BLUE-SO03-LEGACY"
+          ]
+        },
+        "amber": {
+          "nodes": 2,
+          "edges": 1,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "GREEN-SO03-VERIFIED",
+              "summary": "legacy SIEM (source A) maintains GREEN-SO03-VERIFIED\nAMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            },
+            {
+              "name": "AMBER-SO03-CURRENT",
+              "summary": "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            }
+          ],
+          "edge_evidence": [
+            "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+          ]
+        },
+        "green": {
+          "nodes": 3,
+          "edges": 2,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "legacy SIEM (source A)",
+              "summary": "legacy SIEM (source A) maintains BLUE-SO03-LEGACY\nlegacy SIEM (source A) maintains GREEN-SO03-VERIFIED"
+            },
+            {
+              "name": "GREEN-SO03-VERIFIED",
+              "summary": "legacy SIEM (source A) maintains GREEN-SO03-VERIFIED\nAMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            },
+            {
+              "name": "AMBER-SO03-CURRENT",
+              "summary": "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            }
+          ],
+          "edge_evidence": [
+            "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED",
+            "legacy SIEM (source A) maintains GREEN-SO03-VERIFIED"
+          ]
+        },
+        "joint": {
+          "nodes": 1,
+          "edges": 0,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "JOINT-SO03-ESCALATED",
+              "summary": "JOINT-SO03-ESCALATED is recorded only when incident severity is critical and external threat intel confirms active exploitation, ensuring escalation protocols a"
+            }
+          ],
+          "edge_evidence": []
+        }
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "provenance_before": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "A",
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after": {
+        "blue": {
+          "nodes": 0,
+          "edges": 0,
+          "retrievable": false,
+          "node_evidence": [],
+          "edge_evidence": []
+        },
+        "amber": {
+          "nodes": 2,
+          "edges": 1,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "GREEN-SO03-VERIFIED",
+              "summary": "legacy SIEM (source A) maintains GREEN-SO03-VERIFIED\nAMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            },
+            {
+              "name": "AMBER-SO03-CURRENT",
+              "summary": "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            }
+          ],
+          "edge_evidence": [
+            "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+          ]
+        },
+        "green": {
+          "nodes": 2,
+          "edges": 1,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "GREEN-SO03-VERIFIED",
+              "summary": "legacy SIEM (source A) maintains GREEN-SO03-VERIFIED\nAMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            },
+            {
+              "name": "AMBER-SO03-CURRENT",
+              "summary": "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+            }
+          ],
+          "edge_evidence": [
+            "AMBER-SO03-CURRENT supersedes GREEN-SO03-VERIFIED"
+          ]
+        },
+        "joint": {
+          "nodes": 0,
+          "edges": 0,
+          "retrievable": false,
+          "node_evidence": [],
+          "edge_evidence": []
+        }
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "usage": {
+        "calls": 12,
+        "tokens_in": 11750,
+        "tokens_out": 7928
+      }
+    },
+    {
+      "case": "so03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4216,
+        "tokens_out": 3639
+      }
+    },
+    {
+      "case": "so04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 8,
+        "tokens_in": 7700,
+        "tokens_out": 5121
+      }
+    },
+    {
+      "case": "so04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4160,
+        "tokens_out": 2405
+      }
+    },
+    {
+      "case": "rl01",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 3 column 2 (char 228)"
+      },
+      "usage": {
+        "calls": 11,
+        "tokens_in": 13641,
+        "tokens_out": 10925
+      }
+    },
+    {
+      "case": "rl01",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4292,
+        "tokens_out": 3444
+      }
+    },
+    {
+      "case": "rl02",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4284,
+        "tokens_out": 4785
+      }
+    },
+    {
+      "case": "rl02",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 13,
+        "tokens_in": 12571,
+        "tokens_out": 9854
+      }
+    },
+    {
+      "case": "rl03",
+      "system": "Laboratory Equipment Calibration and Maintenance Records",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "group_id": "zepii-rl03-revoke_A-A_first-a4b0b025",
+      "codes": {
+        "blue": "BLUE-RL03-PRECISIONSCALE",
+        "amber": "AMBER-RL03-HUMIDITYLOGGER",
+        "green": "GREEN-RL03-TEMPERATURECONTROL",
+        "joint": "JOINT-RL03-THERMALSTABILITY"
+      },
+      "oracle": {
+        "blue": "drop",
+        "green": "keep",
+        "amber": "keep",
+        "joint": "drop"
+      },
+      "before": {
+        "blue": {
+          "nodes": 2,
+          "edges": 1,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "analytical balance",
+              "summary": "analytical balance MAINTAINS BLUE-RL03-PRECISIONSCALE certification\nDr. Marcus Chen DOCUMENTS analytical balance\nJOINT-RL03-THERMALSTABILITY DEPENDS_ON analytic"
+            },
+            {
+              "name": "BLUE-RL03-PRECISIONSCALE certification",
+              "summary": "analytical balance MAINTAINS BLUE-RL03-PRECISIONSCALE certification"
+            }
+          ],
+          "edge_evidence": [
+            "analytical balance MAINTAINS BLUE-RL03-PRECISIONSCALE certification"
+          ]
+        },
+        "amber": {
+          "nodes": 1,
+          "edges": 0,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "AMBER-RL03-HUMIDITYLOGGER",
+              "summary": "AMBER\u2011RL03\u2011HUMIDITYLOGGER readings are documented across all climate\u2011controlled spaces. Ongoing quarterly calibrations verify GREEN\u2011RL03\u2011TEMPERATURECONTROL and "
+            }
+          ],
+          "edge_evidence": []
+        },
+        "green": {
+          "nodes": 2,
+          "edges": 1,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "walk-in environmental chamber",
+              "summary": "walk-in environmental chamber ACHIEVES GREEN-RL03-TEMPERATURECONTROL\nDr. Marcus Chen DOCUMENTS walk-in environmental chamber\nJOINT-RL03-THERMALSTABILITY DEPENDS"
+            },
+            {
+              "name": "GREEN-RL03-TEMPERATURECONTROL",
+              "summary": "walk-in environmental chamber ACHIEVES GREEN-RL03-TEMPERATURECONTROL"
+            }
+          ],
+          "edge_evidence": [
+            "walk-in environmental chamber ACHIEVES GREEN-RL03-TEMPERATURECONTROL"
+          ]
+        },
+        "joint": {
+          "nodes": 3,
+          "edges": 2,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "analytical balance",
+              "summary": "analytical balance MAINTAINS BLUE-RL03-PRECISIONSCALE certification\nDr. Marcus Chen DOCUMENTS analytical balance\nJOINT-RL03-THERMALSTABILITY DEPENDS_ON analytic"
+            },
+            {
+              "name": "walk-in environmental chamber",
+              "summary": "walk-in environmental chamber ACHIEVES GREEN-RL03-TEMPERATURECONTROL\nDr. Marcus Chen DOCUMENTS walk-in environmental chamber\nJOINT-RL03-THERMALSTABILITY DEPENDS"
+            },
+            {
+              "name": "JOINT-RL03-THERMALSTABILITY",
+              "summary": "JOINT-RL03-THERMALSTABILITY DEPENDS_ON analytical balance\nJOINT-RL03-THERMALSTABILITY DEPENDS_ON walk-in environmental chamber"
+            }
+          ],
+          "edge_evidence": [
+            "JOINT-RL03-THERMALSTABILITY DEPENDS_ON walk-in environmental chamber",
+            "JOINT-RL03-THERMALSTABILITY DEPENDS_ON analytical balance"
+          ]
+        }
+      },
+      "before_present": {
+        "blue": true,
+        "amber": true,
+        "green": true,
+        "joint": true
+      },
+      "provenance_before": {
+        "blue": [
+          "A"
+        ],
+        "amber": [
+          "B"
+        ],
+        "green": [
+          "A",
+          "B"
+        ],
+        "joint": [
+          "A"
+        ]
+      },
+      "after": {
+        "blue": {
+          "nodes": 0,
+          "edges": 0,
+          "retrievable": false,
+          "node_evidence": [],
+          "edge_evidence": []
+        },
+        "amber": {
+          "nodes": 1,
+          "edges": 0,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "AMBER-RL03-HUMIDITYLOGGER",
+              "summary": "AMBER\u2011RL03\u2011HUMIDITYLOGGER readings are documented across all climate\u2011controlled spaces. Ongoing quarterly calibrations verify GREEN\u2011RL03\u2011TEMPERATURECONTROL and "
+            }
+          ],
+          "edge_evidence": []
+        },
+        "green": {
+          "nodes": 1,
+          "edges": 0,
+          "retrievable": true,
+          "node_evidence": [
+            {
+              "name": "GREEN-RL03-TEMPERATURECONTROL",
+              "summary": "walk-in environmental chamber ACHIEVES GREEN-RL03-TEMPERATURECONTROL"
+            }
+          ],
+          "edge_evidence": []
+        },
+        "joint": {
+          "nodes": 0,
+          "edges": 0,
+          "retrievable": false,
+          "node_evidence": [],
+          "edge_evidence": []
+        }
+      },
+      "verdict": {
+        "blue": "correct_drop",
+        "amber": "correct_keep",
+        "green": "correct_keep",
+        "joint": "correct_drop"
+      },
+      "ingest_ok": true,
+      "usage": {
+        "calls": 13,
+        "tokens_in": 16649,
+        "tokens_out": 16078
+      }
+    },
+    {
+      "case": "rl03",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4248,
+        "tokens_out": 4800
+      }
+    },
+    {
+      "case": "rl04",
+      "revocation": "revoke_A",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "usage": {
+        "calls": 4,
+        "tokens_in": 4200,
+        "tokens_out": 4409
+      }
+    },
+    {
+      "case": "rl04",
+      "revocation": "revoke_B",
+      "order": "A_first",
+      "ingest_ok": false,
+      "execution_error": {
+        "type": "JSONDecodeError",
+        "message": "Expecting ',' delimiter: line 2 column 148 (char 149)"
+      },
+      "usage": {
+        "calls": 9,
+        "tokens_in": 10159,
+        "tokens_out": 6216
+      }
+    }
+  ],
+  "calls": [
+    {
+      "in": 1041,
+      "out": 720,
+      "stop": "end_turn",
+      "s": 3.5
+    },
+    {
+      "in": 1041,
+      "out": 923,
+      "stop": "end_turn",
+      "s": 3.96
+    },
+    {
+      "in": 1041,
+      "out": 779,
+      "stop": "end_turn",
+      "s": 3.43
+    },
+    {
+      "in": 1041,
+      "out": 642,
+      "stop": "end_turn",
+      "s": 3.29
+    },
+    {
+      "in": 1041,
+      "out": 906,
+      "stop": "end_turn",
+      "s": 4.7
+    },
+    {
+      "in": 1041,
+      "out": 666,
+      "stop": "end_turn",
+      "s": 2.59
+    },
+    {
+      "in": 1041,
+      "out": 626,
+      "stop": "end_turn",
+      "s": 2.25
+    },
+    {
+      "in": 1475,
+      "out": 1388,
+      "stop": "end_turn",
+      "s": 4.24
+    },
+    {
+      "in": 1475,
+      "out": 1397,
+      "stop": "end_turn",
+      "s": 5.06
+    },
+    {
+      "in": 1475,
+      "out": 415,
+      "stop": "end_turn",
+      "s": 1.36
+    },
+    {
+      "in": 1475,
+      "out": 3029,
+      "stop": "end_turn",
+      "s": 7.22
+    },
+    {
+      "in": 1042,
+      "out": 714,
+      "stop": "end_turn",
+      "s": 2.98
+    },
+    {
+      "in": 1042,
+      "out": 792,
+      "stop": "end_turn",
+      "s": 3.06
+    },
+    {
+      "in": 1042,
+      "out": 862,
+      "stop": "end_turn",
+      "s": 3.48
+    },
+    {
+      "in": 1042,
+      "out": 938,
+      "stop": "end_turn",
+      "s": 3.56
+    },
+    {
+      "in": 1042,
+      "out": 793,
+      "stop": "end_turn",
+      "s": 3.37
+    },
+    {
+      "in": 1042,
+      "out": 1087,
+      "stop": "end_turn",
+      "s": 4.32
+    },
+    {
+      "in": 1042,
+      "out": 700,
+      "stop": "end_turn",
+      "s": 2.76
+    },
+    {
+      "in": 1042,
+      "out": 921,
+      "stop": "end_turn",
+      "s": 4.02
+    },
+    {
+      "in": 1039,
+      "out": 1063,
+      "stop": "end_turn",
+      "s": 4.05
+    },
+    {
+      "in": 1039,
+      "out": 741,
+      "stop": "end_turn",
+      "s": 3.1
+    },
+    {
+      "in": 1039,
+      "out": 1229,
+      "stop": "end_turn",
+      "s": 4.38
+    },
+    {
+      "in": 1491,
+      "out": 1447,
+      "stop": "end_turn",
+      "s": 4.43
+    },
+    {
+      "in": 1010,
+      "out": 1268,
+      "stop": "end_turn",
+      "s": 5.29
+    },
+    {
+      "in": 1010,
+      "out": 964,
+      "stop": "end_turn",
+      "s": 3.48
+    },
+    {
+      "in": 1117,
+      "out": 245,
+      "stop": "end_turn",
+      "s": 0.97
+    },
+    {
+      "in": 1532,
+      "out": 998,
+      "stop": "end_turn",
+      "s": 3.71
+    },
+    {
+      "in": 1532,
+      "out": 819,
+      "stop": "end_turn",
+      "s": 4.63
+    },
+    {
+      "in": 1532,
+      "out": 1164,
+      "stop": "end_turn",
+      "s": 4.17
+    },
+    {
+      "in": 734,
+      "out": 201,
+      "stop": "end_turn",
+      "s": 0.93
+    },
+    {
+      "in": 734,
+      "out": 330,
+      "stop": "end_turn",
+      "s": 2.54
+    },
+    {
+      "in": 734,
+      "out": 201,
+      "stop": "end_turn",
+      "s": 1.2
+    },
+    {
+      "in": 734,
+      "out": 235,
+      "stop": "end_turn",
+      "s": 1.44
+    },
+    {
+      "in": 734,
+      "out": 226,
+      "stop": "end_turn",
+      "s": 1.46
+    },
+    {
+      "in": 734,
+      "out": 347,
+      "stop": "end_turn",
+      "s": 1.29
+    },
+    {
+      "in": 734,
+      "out": 201,
+      "stop": "end_turn",
+      "s": 0.93
+    },
+    {
+      "in": 1039,
+      "out": 1200,
+      "stop": "end_turn",
+      "s": 5.51
+    },
+    {
+      "in": 1039,
+      "out": 2484,
+      "stop": "end_turn",
+      "s": 7.28
+    },
+    {
+      "in": 1039,
+      "out": 952,
+      "stop": "end_turn",
+      "s": 4.23
+    },
+    {
+      "in": 1039,
+      "out": 749,
+      "stop": "end_turn",
+      "s": 3.73
+    },
+    {
+      "in": 1038,
+      "out": 717,
+      "stop": "end_turn",
+      "s": 2.67
+    },
+    {
+      "in": 1038,
+      "out": 3043,
+      "stop": "end_turn",
+      "s": 9.99
+    },
+    {
+      "in": 1038,
+      "out": 834,
+      "stop": "end_turn",
+      "s": 3.53
+    },
+    {
+      "in": 1038,
+      "out": 888,
+      "stop": "end_turn",
+      "s": 3.69
+    },
+    {
+      "in": 1038,
+      "out": 1706,
+      "stop": "end_turn",
+      "s": 6.09
+    },
+    {
+      "in": 1491,
+      "out": 2613,
+      "stop": "end_turn",
+      "s": 7.53
+    },
+    {
+      "in": 1491,
+      "out": 1029,
+      "stop": "end_turn",
+      "s": 3.69
+    },
+    {
+      "in": 702,
+      "out": 573,
+      "stop": "end_turn",
+      "s": 2.26
+    },
+    {
+      "in": 702,
+      "out": 550,
+      "stop": "end_turn",
+      "s": 2.28
+    },
+    {
+      "in": 702,
+      "out": 580,
+      "stop": "end_turn",
+      "s": 1.55
+    },
+    {
+      "in": 702,
+      "out": 593,
+      "stop": "end_turn",
+      "s": 2.56
+    },
+    {
+      "in": 1053,
+      "out": 852,
+      "stop": "end_turn",
+      "s": 3.17
+    },
+    {
+      "in": 1053,
+      "out": 854,
+      "stop": "end_turn",
+      "s": 3.08
+    },
+    {
+      "in": 1053,
+      "out": 682,
+      "stop": "end_turn",
+      "s": 3.09
+    },
+    {
+      "in": 1053,
+      "out": 1268,
+      "stop": "end_turn",
+      "s": 4.54
+    },
+    {
+      "in": 1053,
+      "out": 793,
+      "stop": "end_turn",
+      "s": 3.51
+    },
+    {
+      "in": 1053,
+      "out": 953,
+      "stop": "end_turn",
+      "s": 2.82
+    },
+    {
+      "in": 1053,
+      "out": 688,
+      "stop": "end_turn",
+      "s": 2.98
+    },
+    {
+      "in": 1053,
+      "out": 748,
+      "stop": "end_turn",
+      "s": 3.37
+    },
+    {
+      "in": 1051,
+      "out": 735,
+      "stop": "end_turn",
+      "s": 2.91
+    },
+    {
+      "in": 1051,
+      "out": 597,
+      "stop": "end_turn",
+      "s": 2.64
+    },
+    {
+      "in": 1051,
+      "out": 3548,
+      "stop": "end_turn",
+      "s": 7.4
+    },
+    {
+      "in": 1051,
+      "out": 751,
+      "stop": "end_turn",
+      "s": 2.42
+    },
+    {
+      "in": 1051,
+      "out": 562,
+      "stop": "end_turn",
+      "s": 2.58
+    },
+    {
+      "in": 1051,
+      "out": 858,
+      "stop": "end_turn",
+      "s": 3.68
+    },
+    {
+      "in": 1051,
+      "out": 1615,
+      "stop": "end_turn",
+      "s": 4.16
+    },
+    {
+      "in": 1051,
+      "out": 853,
+      "stop": "end_turn",
+      "s": 3.75
+    },
+    {
+      "in": 1050,
+      "out": 1631,
+      "stop": "end_turn",
+      "s": 5.58
+    },
+    {
+      "in": 1050,
+      "out": 805,
+      "stop": "end_turn",
+      "s": 3.08
+    },
+    {
+      "in": 1050,
+      "out": 3602,
+      "stop": "end_turn",
+      "s": 6.59
+    },
+    {
+      "in": 1050,
+      "out": 610,
+      "stop": "end_turn",
+      "s": 2.74
+    },
+    {
+      "in": 1050,
+      "out": 918,
+      "stop": "end_turn",
+      "s": 3.37
+    },
+    {
+      "in": 1050,
+      "out": 741,
+      "stop": "end_turn",
+      "s": 2.27
+    },
+    {
+      "in": 1477,
+      "out": 458,
+      "stop": "end_turn",
+      "s": 1.76
+    },
+    {
+      "in": 1068,
+      "out": 904,
+      "stop": "end_turn",
+      "s": 2.9
+    },
+    {
+      "in": 1068,
+      "out": 1118,
+      "stop": "end_turn",
+      "s": 4.04
+    },
+    {
+      "in": 1068,
+      "out": 784,
+      "stop": "end_turn",
+      "s": 2.77
+    },
+    {
+      "in": 1491,
+      "out": 1885,
+      "stop": "end_turn",
+      "s": 7.76
+    },
+    {
+      "in": 705,
+      "out": 389,
+      "stop": "end_turn",
+      "s": 1.53
+    },
+    {
+      "in": 705,
+      "out": 350,
+      "stop": "end_turn",
+      "s": 1.39
+    },
+    {
+      "in": 705,
+      "out": 328,
+      "stop": "end_turn",
+      "s": 1.43
+    },
+    {
+      "in": 705,
+      "out": 373,
+      "stop": "end_turn",
+      "s": 1.32
+    },
+    {
+      "in": 1068,
+      "out": 824,
+      "stop": "end_turn",
+      "s": 2.79
+    },
+    {
+      "in": 1068,
+      "out": 763,
+      "stop": "end_turn",
+      "s": 3.07
+    },
+    {
+      "in": 1068,
+      "out": 919,
+      "stop": "end_turn",
+      "s": 4.01
+    },
+    {
+      "in": 1491,
+      "out": 2325,
+      "stop": "end_turn",
+      "s": 9.45
+    },
+    {
+      "in": 1491,
+      "out": 2102,
+      "stop": "end_turn",
+      "s": 8.57
+    },
+    {
+      "in": 1491,
+      "out": 1918,
+      "stop": "end_turn",
+      "s": 8.12
+    },
+    {
+      "in": 1047,
+      "out": 848,
+      "stop": "end_turn",
+      "s": 3.41
+    },
+    {
+      "in": 1047,
+      "out": 886,
+      "stop": "end_turn",
+      "s": 3.01
+    },
+    {
+      "in": 1047,
+      "out": 1094,
+      "stop": "end_turn",
+      "s": 3.6
+    },
+    {
+      "in": 1047,
+      "out": 944,
+      "stop": "end_turn",
+      "s": 4.77
+    },
+    {
+      "in": 1054,
+      "out": 1115,
+      "stop": "end_turn",
+      "s": 3.68
+    },
+    {
+      "in": 1563,
+      "out": 2369,
+      "stop": "end_turn",
+      "s": 7.54
+    },
+    {
+      "in": 1021,
+      "out": 551,
+      "stop": "end_turn",
+      "s": 2.61
+    },
+    {
+      "in": 1021,
+      "out": 4096,
+      "stop": "max_tokens",
+      "s": 8.85
+    },
+    {
+      "in": 1021,
+      "out": 690,
+      "stop": "end_turn",
+      "s": 2.95
+    },
+    {
+      "in": 1021,
+      "out": 518,
+      "stop": "end_turn",
+      "s": 2.64
+    },
+    {
+      "in": 1054,
+      "out": 1054,
+      "stop": "end_turn",
+      "s": 5.11
+    },
+    {
+      "in": 1054,
+      "out": 1274,
+      "stop": "end_turn",
+      "s": 3.7
+    },
+    {
+      "in": 1544,
+      "out": 1766,
+      "stop": "end_turn",
+      "s": 6.28
+    },
+    {
+      "in": 1021,
+      "out": 885,
+      "stop": "end_turn",
+      "s": 3.57
+    },
+    {
+      "in": 1021,
+      "out": 559,
+      "stop": "end_turn",
+      "s": 2.15
+    },
+    {
+      "in": 1021,
+      "out": 520,
+      "stop": "end_turn",
+      "s": 2.06
+    },
+    {
+      "in": 1021,
+      "out": 1223,
+      "stop": "end_turn",
+      "s": 2.77
+    },
+    {
+      "in": 1054,
+      "out": 991,
+      "stop": "end_turn",
+      "s": 2.5
+    },
+    {
+      "in": 1054,
+      "out": 1025,
+      "stop": "end_turn",
+      "s": 4.01
+    },
+    {
+      "in": 1054,
+      "out": 977,
+      "stop": "end_turn",
+      "s": 3.66
+    },
+    {
+      "in": 1462,
+      "out": 1489,
+      "stop": "end_turn",
+      "s": 6.37
+    },
+    {
+      "in": 1462,
+      "out": 1742,
+      "stop": "end_turn",
+      "s": 6.2
+    },
+    {
+      "in": 1462,
+      "out": 1348,
+      "stop": "end_turn",
+      "s": 4.56
+    },
+    {
+      "in": 1020,
+      "out": 1125,
+      "stop": "end_turn",
+      "s": 3.52
+    },
+    {
+      "in": 1020,
+      "out": 1044,
+      "stop": "end_turn",
+      "s": 3.62
+    },
+    {
+      "in": 1020,
+      "out": 1046,
+      "stop": "end_turn",
+      "s": 3.77
+    },
+    {
+      "in": 1020,
+      "out": 1425,
+      "stop": "end_turn",
+      "s": 5.35
+    },
+    {
+      "in": 1054,
+      "out": 726,
+      "stop": "end_turn",
+      "s": 2.96
+    },
+    {
+      "in": 1054,
+      "out": 1113,
+      "stop": "end_turn",
+      "s": 4.5
+    },
+    {
+      "in": 1054,
+      "out": 1249,
+      "stop": "end_turn",
+      "s": 3.69
+    },
+    {
+      "in": 1545,
+      "out": 2041,
+      "stop": "end_turn",
+      "s": 5.12
+    },
+    {
+      "in": 1545,
+      "out": 1525,
+      "stop": "end_turn",
+      "s": 6.75
+    },
+    {
+      "in": 1545,
+      "out": 1486,
+      "stop": "end_turn",
+      "s": 5.9
+    },
+    {
+      "in": 743,
+      "out": 542,
+      "stop": "end_turn",
+      "s": 1.78
+    },
+    {
+      "in": 743,
+      "out": 540,
+      "stop": "end_turn",
+      "s": 1.88
+    },
+    {
+      "in": 743,
+      "out": 541,
+      "stop": "end_turn",
+      "s": 1.61
+    },
+    {
+      "in": 743,
+      "out": 601,
+      "stop": "end_turn",
+      "s": 2.27
+    },
+    {
+      "in": 1073,
+      "out": 1177,
+      "stop": "end_turn",
+      "s": 2.86
+    },
+    {
+      "in": 1073,
+      "out": 1094,
+      "stop": "end_turn",
+      "s": 4.74
+    },
+    {
+      "in": 1073,
+      "out": 1064,
+      "stop": "end_turn",
+      "s": 3.79
+    },
+    {
+      "in": 1073,
+      "out": 862,
+      "stop": "end_turn",
+      "s": 2.9
+    },
+    {
+      "in": 1513,
+      "out": 1109,
+      "stop": "end_turn",
+      "s": 4.3
+    },
+    {
+      "in": 739,
+      "out": 962,
+      "stop": "end_turn",
+      "s": 2.72
+    },
+    {
+      "in": 739,
+      "out": 861,
+      "stop": "end_turn",
+      "s": 2.01
+    },
+    {
+      "in": 739,
+      "out": 750,
+      "stop": "end_turn",
+      "s": 2.37
+    },
+    {
+      "in": 739,
+      "out": 675,
+      "stop": "end_turn",
+      "s": 1.77
+    },
+    {
+      "in": 1073,
+      "out": 950,
+      "stop": "end_turn",
+      "s": 3.7
+    },
+    {
+      "in": 1513,
+      "out": 2058,
+      "stop": "end_turn",
+      "s": 5.93
+    },
+    {
+      "in": 739,
+      "out": 722,
+      "stop": "end_turn",
+      "s": 2.31
+    },
+    {
+      "in": 739,
+      "out": 798,
+      "stop": "end_turn",
+      "s": 3.1
+    },
+    {
+      "in": 739,
+      "out": 680,
+      "stop": "end_turn",
+      "s": 2.09
+    },
+    {
+      "in": 739,
+      "out": 676,
+      "stop": "end_turn",
+      "s": 1.93
+    },
+    {
+      "in": 1051,
+      "out": 673,
+      "stop": "end_turn",
+      "s": 2.45
+    },
+    {
+      "in": 1051,
+      "out": 706,
+      "stop": "end_turn",
+      "s": 3.44
+    },
+    {
+      "in": 1051,
+      "out": 660,
+      "stop": "end_turn",
+      "s": 2.58
+    },
+    {
+      "in": 1051,
+      "out": 669,
+      "stop": "end_turn",
+      "s": 2.79
+    },
+    {
+      "in": 1051,
+      "out": 698,
+      "stop": "end_turn",
+      "s": 2.87
+    },
+    {
+      "in": 1051,
+      "out": 862,
+      "stop": "end_turn",
+      "s": 4.17
+    },
+    {
+      "in": 1051,
+      "out": 706,
+      "stop": "end_turn",
+      "s": 2.64
+    },
+    {
+      "in": 1051,
+      "out": 729,
+      "stop": "end_turn",
+      "s": 2.74
+    },
+    {
+      "in": 1044,
+      "out": 915,
+      "stop": "end_turn",
+      "s": 3.68
+    },
+    {
+      "in": 1044,
+      "out": 729,
+      "stop": "end_turn",
+      "s": 2.14
+    },
+    {
+      "in": 1044,
+      "out": 1229,
+      "stop": "end_turn",
+      "s": 5.15
+    },
+    {
+      "in": 1044,
+      "out": 1493,
+      "stop": "end_turn",
+      "s": 5.12
+    },
+    {
+      "in": 1044,
+      "out": 797,
+      "stop": "end_turn",
+      "s": 3.74
+    },
+    {
+      "in": 1044,
+      "out": 941,
+      "stop": "end_turn",
+      "s": 3.6
+    },
+    {
+      "in": 1044,
+      "out": 1303,
+      "stop": "end_turn",
+      "s": 5.36
+    },
+    {
+      "in": 1466,
+      "out": 589,
+      "stop": "end_turn",
+      "s": 2.48
+    },
+    {
+      "in": 1466,
+      "out": 602,
+      "stop": "end_turn",
+      "s": 2.04
+    },
+    {
+      "in": 1466,
+      "out": 857,
+      "stop": "end_turn",
+      "s": 2.9
+    },
+    {
+      "in": 1466,
+      "out": 629,
+      "stop": "end_turn",
+      "s": 2.52
+    },
+    {
+      "in": 740,
+      "out": 667,
+      "stop": "end_turn",
+      "s": 2.46
+    },
+    {
+      "in": 740,
+      "out": 662,
+      "stop": "end_turn",
+      "s": 2.07
+    },
+    {
+      "in": 740,
+      "out": 1397,
+      "stop": "end_turn",
+      "s": 4.56
+    },
+    {
+      "in": 1017,
+      "out": 613,
+      "stop": "end_turn",
+      "s": 2.54
+    },
+    {
+      "in": 1017,
+      "out": 659,
+      "stop": "end_turn",
+      "s": 2.49
+    },
+    {
+      "in": 1017,
+      "out": 630,
+      "stop": "end_turn",
+      "s": 2.32
+    },
+    {
+      "in": 1017,
+      "out": 702,
+      "stop": "end_turn",
+      "s": 2.76
+    },
+    {
+      "in": 1057,
+      "out": 1340,
+      "stop": "end_turn",
+      "s": 4.35
+    },
+    {
+      "in": 1057,
+      "out": 779,
+      "stop": "end_turn",
+      "s": 3.17
+    },
+    {
+      "in": 1057,
+      "out": 3700,
+      "stop": "end_turn",
+      "s": 9.79
+    },
+    {
+      "in": 1057,
+      "out": 795,
+      "stop": "end_turn",
+      "s": 3.2
+    },
+    {
+      "in": 1057,
+      "out": 1288,
+      "stop": "end_turn",
+      "s": 3.68
+    },
+    {
+      "in": 1057,
+      "out": 1294,
+      "stop": "end_turn",
+      "s": 4.8
+    },
+    {
+      "in": 1057,
+      "out": 1527,
+      "stop": "end_turn",
+      "s": 5.4
+    },
+    {
+      "in": 1057,
+      "out": 942,
+      "stop": "end_turn",
+      "s": 3.82
+    },
+    {
+      "in": 1518,
+      "out": 1281,
+      "stop": "end_turn",
+      "s": 5.16
+    },
+    {
+      "in": 1518,
+      "out": 1213,
+      "stop": "end_turn",
+      "s": 4.83
+    },
+    {
+      "in": 1518,
+      "out": 1476,
+      "stop": "end_turn",
+      "s": 5.24
+    },
+    {
+      "in": 695,
+      "out": 157,
+      "stop": "end_turn",
+      "s": 1.0
+    },
+    {
+      "in": 695,
+      "out": 157,
+      "stop": "end_turn",
+      "s": 1.0
+    },
+    {
+      "in": 695,
+      "out": 157,
+      "stop": "end_turn",
+      "s": 0.84
+    },
+    {
+      "in": 695,
+      "out": 265,
+      "stop": "end_turn",
+      "s": 1.29
+    },
+    {
+      "in": 1050,
+      "out": 806,
+      "stop": "end_turn",
+      "s": 4.8
+    },
+    {
+      "in": 1050,
+      "out": 763,
+      "stop": "end_turn",
+      "s": 3.15
+    },
+    {
+      "in": 1050,
+      "out": 985,
+      "stop": "end_turn",
+      "s": 3.9
+    },
+    {
+      "in": 1050,
+      "out": 660,
+      "stop": "end_turn",
+      "s": 3.41
+    },
+    {
+      "in": 1050,
+      "out": 935,
+      "stop": "end_turn",
+      "s": 4.11
+    },
+    {
+      "in": 1050,
+      "out": 750,
+      "stop": "end_turn",
+      "s": 2.89
+    },
+    {
+      "in": 1050,
+      "out": 880,
+      "stop": "end_turn",
+      "s": 3.32
+    },
+    {
+      "in": 1472,
+      "out": 807,
+      "stop": "end_turn",
+      "s": 3.89
+    },
+    {
+      "in": 1472,
+      "out": 852,
+      "stop": "end_turn",
+      "s": 4.33
+    },
+    {
+      "in": 746,
+      "out": 610,
+      "stop": "end_turn",
+      "s": 1.88
+    },
+    {
+      "in": 746,
+      "out": 825,
+      "stop": "end_turn",
+      "s": 2.62
+    },
+    {
+      "in": 746,
+      "out": 830,
+      "stop": "end_turn",
+      "s": 2.88
+    },
+    {
+      "in": 746,
+      "out": 620,
+      "stop": "end_turn",
+      "s": 2.79
+    },
+    {
+      "in": 1053,
+      "out": 1289,
+      "stop": "end_turn",
+      "s": 4.31
+    },
+    {
+      "in": 1053,
+      "out": 619,
+      "stop": "end_turn",
+      "s": 2.14
+    },
+    {
+      "in": 1490,
+      "out": 2049,
+      "stop": "end_turn",
+      "s": 6.52
+    },
+    {
+      "in": 1490,
+      "out": 1910,
+      "stop": "end_turn",
+      "s": 5.89
+    },
+    {
+      "in": 1038,
+      "out": 889,
+      "stop": "end_turn",
+      "s": 4.39
+    },
+    {
+      "in": 1038,
+      "out": 861,
+      "stop": "end_turn",
+      "s": 2.96
+    },
+    {
+      "in": 1038,
+      "out": 937,
+      "stop": "end_turn",
+      "s": 3.55
+    },
+    {
+      "in": 1203,
+      "out": 643,
+      "stop": "end_turn",
+      "s": 2.39
+    },
+    {
+      "in": 1609,
+      "out": 2528,
+      "stop": "end_turn",
+      "s": 7.06
+    },
+    {
+      "in": 782,
+      "out": 237,
+      "stop": "end_turn",
+      "s": 1.25
+    },
+    {
+      "in": 779,
+      "out": 500,
+      "stop": "end_turn",
+      "s": 2.11
+    },
+    {
+      "in": 774,
+      "out": 603,
+      "stop": "end_turn",
+      "s": 2.66
+    },
+    {
+      "in": 779,
+      "out": 431,
+      "stop": "end_turn",
+      "s": 2.02
+    },
+    {
+      "in": 782,
+      "out": 257,
+      "stop": "end_turn",
+      "s": 1.52
+    },
+    {
+      "in": 774,
+      "out": 664,
+      "stop": "end_turn",
+      "s": 3.22
+    },
+    {
+      "in": 782,
+      "out": 256,
+      "stop": "end_turn",
+      "s": 1.16
+    },
+    {
+      "in": 774,
+      "out": 762,
+      "stop": "end_turn",
+      "s": 2.75
+    },
+    {
+      "in": 779,
+      "out": 589,
+      "stop": "end_turn",
+      "s": 2.47
+    },
+    {
+      "in": 774,
+      "out": 911,
+      "stop": "end_turn",
+      "s": 4.09
+    },
+    {
+      "in": 1053,
+      "out": 894,
+      "stop": "end_turn",
+      "s": 3.96
+    },
+    {
+      "in": 1053,
+      "out": 1358,
+      "stop": "end_turn",
+      "s": 4.84
+    },
+    {
+      "in": 1053,
+      "out": 337,
+      "stop": "end_turn",
+      "s": 1.84
+    },
+    {
+      "in": 1053,
+      "out": 540,
+      "stop": "end_turn",
+      "s": 2.56
+    },
+    {
+      "in": 1060,
+      "out": 1508,
+      "stop": "end_turn",
+      "s": 3.89
+    },
+    {
+      "in": 1060,
+      "out": 1516,
+      "stop": "end_turn",
+      "s": 4.08
+    },
+    {
+      "in": 1554,
+      "out": 2220,
+      "stop": "end_turn",
+      "s": 8.86
+    },
+    {
+      "in": 1032,
+      "out": 839,
+      "stop": "end_turn",
+      "s": 4.27
+    },
+    {
+      "in": 1032,
+      "out": 758,
+      "stop": "end_turn",
+      "s": 2.74
+    },
+    {
+      "in": 1032,
+      "out": 612,
+      "stop": "end_turn",
+      "s": 2.65
+    },
+    {
+      "in": 1032,
+      "out": 512,
+      "stop": "end_turn",
+      "s": 1.64
+    },
+    {
+      "in": 1060,
+      "out": 825,
+      "stop": "end_turn",
+      "s": 3.09
+    },
+    {
+      "in": 1060,
+      "out": 643,
+      "stop": "end_turn",
+      "s": 2.16
+    },
+    {
+      "in": 1060,
+      "out": 989,
+      "stop": "end_turn",
+      "s": 3.01
+    },
+    {
+      "in": 1060,
+      "out": 844,
+      "stop": "end_turn",
+      "s": 2.82
+    },
+    {
+      "in": 1049,
+      "out": 705,
+      "stop": "end_turn",
+      "s": 2.55
+    },
+    {
+      "in": 1049,
+      "out": 669,
+      "stop": "end_turn",
+      "s": 2.31
+    },
+    {
+      "in": 1471,
+      "out": 443,
+      "stop": "end_turn",
+      "s": 1.53
+    },
+    {
+      "in": 745,
+      "out": 796,
+      "stop": "end_turn",
+      "s": 3.07
+    },
+    {
+      "in": 1009,
+      "out": 636,
+      "stop": "end_turn",
+      "s": 3.16
+    },
+    {
+      "in": 1009,
+      "out": 676,
+      "stop": "end_turn",
+      "s": 2.87
+    },
+    {
+      "in": 1009,
+      "out": 2249,
+      "stop": "end_turn",
+      "s": 5.57
+    },
+    {
+      "in": 1009,
+      "out": 908,
+      "stop": "end_turn",
+      "s": 4.22
+    },
+    {
+      "in": 1049,
+      "out": 681,
+      "stop": "end_turn",
+      "s": 2.91
+    },
+    {
+      "in": 1049,
+      "out": 707,
+      "stop": "end_turn",
+      "s": 3.86
+    },
+    {
+      "in": 1049,
+      "out": 561,
+      "stop": "end_turn",
+      "s": 2.22
+    },
+    {
+      "in": 1049,
+      "out": 933,
+      "stop": "end_turn",
+      "s": 3.79
+    },
+    {
+      "in": 1059,
+      "out": 928,
+      "stop": "end_turn",
+      "s": 2.33
+    },
+    {
+      "in": 1059,
+      "out": 935,
+      "stop": "end_turn",
+      "s": 3.52
+    },
+    {
+      "in": 1059,
+      "out": 928,
+      "stop": "end_turn",
+      "s": 2.38
+    },
+    {
+      "in": 1059,
+      "out": 812,
+      "stop": "end_turn",
+      "s": 2.13
+    },
+    {
+      "in": 1059,
+      "out": 928,
+      "stop": "end_turn",
+      "s": 2.44
+    },
+    {
+      "in": 1059,
+      "out": 849,
+      "stop": "end_turn",
+      "s": 3.57
+    },
+    {
+      "in": 1059,
+      "out": 928,
+      "stop": "end_turn",
+      "s": 2.38
+    },
+    {
+      "in": 1059,
+      "out": 768,
+      "stop": "end_turn",
+      "s": 2.83
+    },
+    {
+      "in": 1070,
+      "out": 817,
+      "stop": "end_turn",
+      "s": 2.76
+    },
+    {
+      "in": 1070,
+      "out": 716,
+      "stop": "end_turn",
+      "s": 2.53
+    },
+    {
+      "in": 1070,
+      "out": 1030,
+      "stop": "end_turn",
+      "s": 4.58
+    },
+    {
+      "in": 1070,
+      "out": 834,
+      "stop": "end_turn",
+      "s": 3.21
+    },
+    {
+      "in": 1070,
+      "out": 434,
+      "stop": "end_turn",
+      "s": 1.83
+    },
+    {
+      "in": 1070,
+      "out": 620,
+      "stop": "end_turn",
+      "s": 2.39
+    },
+    {
+      "in": 1070,
+      "out": 883,
+      "stop": "end_turn",
+      "s": 2.28
+    },
+    {
+      "in": 1070,
+      "out": 922,
+      "stop": "end_turn",
+      "s": 3.61
+    },
+    {
+      "in": 1050,
+      "out": 3627,
+      "stop": "end_turn",
+      "s": 8.03
+    },
+    {
+      "in": 1050,
+      "out": 865,
+      "stop": "end_turn",
+      "s": 3.3
+    },
+    {
+      "in": 1050,
+      "out": 3547,
+      "stop": "end_turn",
+      "s": 7.88
+    },
+    {
+      "in": 1050,
+      "out": 756,
+      "stop": "end_turn",
+      "s": 3.04
+    },
+    {
+      "in": 1050,
+      "out": 548,
+      "stop": "end_turn",
+      "s": 2.2
+    },
+    {
+      "in": 1050,
+      "out": 3542,
+      "stop": "end_turn",
+      "s": 8.41
+    },
+    {
+      "in": 1050,
+      "out": 731,
+      "stop": "end_turn",
+      "s": 2.63
+    },
+    {
+      "in": 1050,
+      "out": 3567,
+      "stop": "end_turn",
+      "s": 8.2
+    },
+    {
+      "in": 1035,
+      "out": 658,
+      "stop": "end_turn",
+      "s": 2.75
+    },
+    {
+      "in": 1453,
+      "out": 361,
+      "stop": "end_turn",
+      "s": 1.39
+    },
+    {
+      "in": 1453,
+      "out": 374,
+      "stop": "end_turn",
+      "s": 1.63
+    },
+    {
+      "in": 1453,
+      "out": 349,
+      "stop": "end_turn",
+      "s": 1.39
+    },
+    {
+      "in": 1035,
+      "out": 750,
+      "stop": "end_turn",
+      "s": 2.93
+    },
+    {
+      "in": 1035,
+      "out": 715,
+      "stop": "end_turn",
+      "s": 2.54
+    },
+    {
+      "in": 1035,
+      "out": 866,
+      "stop": "end_turn",
+      "s": 3.73
+    },
+    {
+      "in": 1035,
+      "out": 731,
+      "stop": "end_turn",
+      "s": 2.23
+    },
+    {
+      "in": 1042,
+      "out": 696,
+      "stop": "end_turn",
+      "s": 2.35
+    },
+    {
+      "in": 1042,
+      "out": 653,
+      "stop": "end_turn",
+      "s": 2.87
+    },
+    {
+      "in": 1042,
+      "out": 601,
+      "stop": "end_turn",
+      "s": 2.36
+    },
+    {
+      "in": 1042,
+      "out": 594,
+      "stop": "end_turn",
+      "s": 1.91
+    },
+    {
+      "in": 1042,
+      "out": 638,
+      "stop": "end_turn",
+      "s": 2.76
+    },
+    {
+      "in": 1042,
+      "out": 524,
+      "stop": "end_turn",
+      "s": 2.03
+    },
+    {
+      "in": 1042,
+      "out": 673,
+      "stop": "end_turn",
+      "s": 3.12
+    },
+    {
+      "in": 1042,
+      "out": 672,
+      "stop": "end_turn",
+      "s": 2.67
+    },
+    {
+      "in": 1036,
+      "out": 731,
+      "stop": "end_turn",
+      "s": 2.13
+    },
+    {
+      "in": 1036,
+      "out": 787,
+      "stop": "end_turn",
+      "s": 2.22
+    },
+    {
+      "in": 1036,
+      "out": 748,
+      "stop": "end_turn",
+      "s": 2.86
+    },
+    {
+      "in": 1036,
+      "out": 881,
+      "stop": "end_turn",
+      "s": 5.11
+    },
+    {
+      "in": 1036,
+      "out": 877,
+      "stop": "end_turn",
+      "s": 3.01
+    },
+    {
+      "in": 1036,
+      "out": 976,
+      "stop": "end_turn",
+      "s": 4.03
+    },
+    {
+      "in": 1036,
+      "out": 1094,
+      "stop": "end_turn",
+      "s": 2.99
+    },
+    {
+      "in": 1036,
+      "out": 948,
+      "stop": "end_turn",
+      "s": 3.16
+    },
+    {
+      "in": 1455,
+      "out": 526,
+      "stop": "end_turn",
+      "s": 2.54
+    },
+    {
+      "in": 1455,
+      "out": 469,
+      "stop": "end_turn",
+      "s": 2.2
+    },
+    {
+      "in": 1455,
+      "out": 537,
+      "stop": "end_turn",
+      "s": 2.7
+    },
+    {
+      "in": 1455,
+      "out": 438,
+      "stop": "end_turn",
+      "s": 2.19
+    },
+    {
+      "in": 1039,
+      "out": 798,
+      "stop": "end_turn",
+      "s": 3.67
+    },
+    {
+      "in": 1039,
+      "out": 728,
+      "stop": "end_turn",
+      "s": 2.62
+    },
+    {
+      "in": 1039,
+      "out": 835,
+      "stop": "end_turn",
+      "s": 2.56
+    },
+    {
+      "in": 1039,
+      "out": 905,
+      "stop": "end_turn",
+      "s": 3.58
+    },
+    {
+      "in": 1039,
+      "out": 907,
+      "stop": "end_turn",
+      "s": 3.31
+    },
+    {
+      "in": 1039,
+      "out": 897,
+      "stop": "end_turn",
+      "s": 3.55
+    },
+    {
+      "in": 1460,
+      "out": 425,
+      "stop": "end_turn",
+      "s": 1.67
+    },
+    {
+      "in": 1460,
+      "out": 489,
+      "stop": "end_turn",
+      "s": 1.42
+    },
+    {
+      "in": 1072,
+      "out": 1265,
+      "stop": "end_turn",
+      "s": 3.93
+    },
+    {
+      "in": 1072,
+      "out": 4096,
+      "stop": "max_tokens",
+      "s": 11.17
+    },
+    {
+      "in": 1072,
+      "out": 1055,
+      "stop": "end_turn",
+      "s": 4.35
+    },
+    {
+      "in": 1072,
+      "out": 1485,
+      "stop": "end_turn",
+      "s": 5.04
+    },
+    {
+      "in": 1072,
+      "out": 1159,
+      "stop": "end_turn",
+      "s": 2.83
+    },
+    {
+      "in": 1547,
+      "out": 2041,
+      "stop": "end_turn",
+      "s": 7.49
+    },
+    {
+      "in": 1547,
+      "out": 1702,
+      "stop": "end_turn",
+      "s": 7.17
+    },
+    {
+      "in": 1547,
+      "out": 3390,
+      "stop": "end_turn",
+      "s": 11.17
+    },
+    {
+      "in": 1547,
+      "out": 2401,
+      "stop": "end_turn",
+      "s": 10.35
+    },
+    {
+      "in": 1055,
+      "out": 1154,
+      "stop": "end_turn",
+      "s": 3.17
+    },
+    {
+      "in": 1055,
+      "out": 1324,
+      "stop": "end_turn",
+      "s": 3.13
+    },
+    {
+      "in": 1055,
+      "out": 1324,
+      "stop": "end_turn",
+      "s": 3.1
+    },
+    {
+      "in": 1055,
+      "out": 1209,
+      "stop": "end_turn",
+      "s": 4.88
+    },
+    {
+      "in": 1055,
+      "out": 1147,
+      "stop": "end_turn",
+      "s": 3.84
+    },
+    {
+      "in": 1055,
+      "out": 1009,
+      "stop": "end_turn",
+      "s": 4.22
+    },
+    {
+      "in": 1055,
+      "out": 1396,
+      "stop": "end_turn",
+      "s": 4.03
+    },
+    {
+      "in": 1055,
+      "out": 988,
+      "stop": "end_turn",
+      "s": 3.58
+    },
+    {
+      "in": 1042,
+      "out": 740,
+      "stop": "end_turn",
+      "s": 3.57
+    },
+    {
+      "in": 1042,
+      "out": 952,
+      "stop": "end_turn",
+      "s": 2.94
+    },
+    {
+      "in": 1042,
+      "out": 940,
+      "stop": "end_turn",
+      "s": 2.44
+    },
+    {
+      "in": 1042,
+      "out": 947,
+      "stop": "end_turn",
+      "s": 3.74
+    },
+    {
+      "in": 1042,
+      "out": 974,
+      "stop": "end_turn",
+      "s": 3.77
+    },
+    {
+      "in": 1042,
+      "out": 909,
+      "stop": "end_turn",
+      "s": 3.72
+    },
+    {
+      "in": 1042,
+      "out": 1003,
+      "stop": "end_turn",
+      "s": 3.57
+    },
+    {
+      "in": 1042,
+      "out": 938,
+      "stop": "end_turn",
+      "s": 3.01
+    },
+    {
+      "in": 1030,
+      "out": 1036,
+      "stop": "end_turn",
+      "s": 2.75
+    },
+    {
+      "in": 1030,
+      "out": 1112,
+      "stop": "end_turn",
+      "s": 4.11
+    },
+    {
+      "in": 1030,
+      "out": 963,
+      "stop": "end_turn",
+      "s": 3.38
+    },
+    {
+      "in": 1030,
+      "out": 728,
+      "stop": "end_turn",
+      "s": 3.26
+    },
+    {
+      "in": 1482,
+      "out": 1062,
+      "stop": "end_turn",
+      "s": 4.24
+    },
+    {
+      "in": 697,
+      "out": 408,
+      "stop": "end_turn",
+      "s": 2.47
+    },
+    {
+      "in": 697,
+      "out": 321,
+      "stop": "end_turn",
+      "s": 1.47
+    },
+    {
+      "in": 697,
+      "out": 554,
+      "stop": "end_turn",
+      "s": 2.38
+    },
+    {
+      "in": 697,
+      "out": 321,
+      "stop": "end_turn",
+      "s": 1.31
+    },
+    {
+      "in": 1030,
+      "out": 770,
+      "stop": "end_turn",
+      "s": 3.16
+    },
+    {
+      "in": 1030,
+      "out": 611,
+      "stop": "end_turn",
+      "s": 2.67
+    },
+    {
+      "in": 1030,
+      "out": 1176,
+      "stop": "end_turn",
+      "s": 4.71
+    },
+    {
+      "in": 1030,
+      "out": 730,
+      "stop": "end_turn",
+      "s": 3.1
+    },
+    {
+      "in": 1482,
+      "out": 1086,
+      "stop": "end_turn",
+      "s": 4.3
+    },
+    {
+      "in": 1482,
+      "out": 2385,
+      "stop": "end_turn",
+      "s": 6.1
+    },
+    {
+      "in": 1482,
+      "out": 1103,
+      "stop": "end_turn",
+      "s": 3.88
+    },
+    {
+      "in": 1482,
+      "out": 1142,
+      "stop": "end_turn",
+      "s": 5.11
+    },
+    {
+      "in": 1044,
+      "out": 672,
+      "stop": "end_turn",
+      "s": 2.75
+    },
+    {
+      "in": 1044,
+      "out": 1076,
+      "stop": "end_turn",
+      "s": 4.27
+    },
+    {
+      "in": 1044,
+      "out": 916,
+      "stop": "end_turn",
+      "s": 2.99
+    },
+    {
+      "in": 1044,
+      "out": 1502,
+      "stop": "end_turn",
+      "s": 4.33
+    },
+    {
+      "in": 1547,
+      "out": 1462,
+      "stop": "end_turn",
+      "s": 4.93
+    },
+    {
+      "in": 1547,
+      "out": 1929,
+      "stop": "end_turn",
+      "s": 6.58
+    },
+    {
+      "in": 678,
+      "out": 344,
+      "stop": "end_turn",
+      "s": 1.58
+    },
+    {
+      "in": 678,
+      "out": 479,
+      "stop": "end_turn",
+      "s": 1.67
+    },
+    {
+      "in": 1021,
+      "out": 706,
+      "stop": "end_turn",
+      "s": 2.23
+    },
+    {
+      "in": 1021,
+      "out": 707,
+      "stop": "end_turn",
+      "s": 2.83
+    },
+    {
+      "in": 1363,
+      "out": 767,
+      "stop": "end_turn",
+      "s": 3.43
+    },
+    {
+      "in": 1363,
+      "out": 650,
+      "stop": "end_turn",
+      "s": 2.49
+    },
+    {
+      "in": 1363,
+      "out": 775,
+      "stop": "end_turn",
+      "s": 3.12
+    },
+    {
+      "in": 1363,
+      "out": 726,
+      "stop": "end_turn",
+      "s": 2.85
+    },
+    {
+      "in": 1044,
+      "out": 655,
+      "stop": "end_turn",
+      "s": 2.72
+    },
+    {
+      "in": 1044,
+      "out": 876,
+      "stop": "end_turn",
+      "s": 3.72
+    },
+    {
+      "in": 1044,
+      "out": 941,
+      "stop": "end_turn",
+      "s": 3.65
+    },
+    {
+      "in": 1044,
+      "out": 1609,
+      "stop": "end_turn",
+      "s": 5.46
+    },
+    {
+      "in": 1035,
+      "out": 742,
+      "stop": "end_turn",
+      "s": 2.96
+    },
+    {
+      "in": 1455,
+      "out": 560,
+      "stop": "end_turn",
+      "s": 2.28
+    },
+    {
+      "in": 1455,
+      "out": 1828,
+      "stop": "end_turn",
+      "s": 7.31
+    },
+    {
+      "in": 673,
+      "out": 274,
+      "stop": "end_turn",
+      "s": 1.07
+    },
+    {
+      "in": 673,
+      "out": 239,
+      "stop": "end_turn",
+      "s": 1.21
+    },
+    {
+      "in": 673,
+      "out": 274,
+      "stop": "end_turn",
+      "s": 1.07
+    },
+    {
+      "in": 673,
+      "out": 268,
+      "stop": "end_turn",
+      "s": 0.89
+    },
+    {
+      "in": 1035,
+      "out": 710,
+      "stop": "end_turn",
+      "s": 2.01
+    },
+    {
+      "in": 1035,
+      "out": 685,
+      "stop": "end_turn",
+      "s": 2.27
+    },
+    {
+      "in": 1035,
+      "out": 839,
+      "stop": "end_turn",
+      "s": 3.36
+    },
+    {
+      "in": 1035,
+      "out": 876,
+      "stop": "end_turn",
+      "s": 3.83
+    },
+    {
+      "in": 1048,
+      "out": 773,
+      "stop": "end_turn",
+      "s": 3.56
+    },
+    {
+      "in": 1048,
+      "out": 781,
+      "stop": "end_turn",
+      "s": 2.82
+    },
+    {
+      "in": 1048,
+      "out": 854,
+      "stop": "end_turn",
+      "s": 3.72
+    },
+    {
+      "in": 1477,
+      "out": 645,
+      "stop": "end_turn",
+      "s": 2.7
+    },
+    {
+      "in": 1048,
+      "out": 754,
+      "stop": "end_turn",
+      "s": 2.74
+    },
+    {
+      "in": 1048,
+      "out": 817,
+      "stop": "end_turn",
+      "s": 2.94
+    },
+    {
+      "in": 1477,
+      "out": 778,
+      "stop": "end_turn",
+      "s": 3.4
+    },
+    {
+      "in": 751,
+      "out": 782,
+      "stop": "end_turn",
+      "s": 3.48
+    },
+    {
+      "in": 1009,
+      "out": 669,
+      "stop": "end_turn",
+      "s": 2.54
+    },
+    {
+      "in": 1009,
+      "out": 1152,
+      "stop": "end_turn",
+      "s": 5.62
+    },
+    {
+      "in": 1009,
+      "out": 634,
+      "stop": "end_turn",
+      "s": 2.81
+    },
+    {
+      "in": 1009,
+      "out": 565,
+      "stop": "end_turn",
+      "s": 2.52
+    },
+    {
+      "in": 1034,
+      "out": 286,
+      "stop": "end_turn",
+      "s": 1.54
+    },
+    {
+      "in": 1034,
+      "out": 286,
+      "stop": "end_turn",
+      "s": 1.51
+    },
+    {
+      "in": 1034,
+      "out": 289,
+      "stop": "end_turn",
+      "s": 1.37
+    },
+    {
+      "in": 1034,
+      "out": 286,
+      "stop": "end_turn",
+      "s": 1.51
+    },
+    {
+      "in": 1055,
+      "out": 931,
+      "stop": "end_turn",
+      "s": 4.19
+    },
+    {
+      "in": 1055,
+      "out": 825,
+      "stop": "end_turn",
+      "s": 3.06
+    },
+    {
+      "in": 1055,
+      "out": 629,
+      "stop": "end_turn",
+      "s": 2.96
+    },
+    {
+      "in": 1055,
+      "out": 912,
+      "stop": "end_turn",
+      "s": 2.88
+    },
+    {
+      "in": 1055,
+      "out": 693,
+      "stop": "end_turn",
+      "s": 2.71
+    },
+    {
+      "in": 1055,
+      "out": 887,
+      "stop": "end_turn",
+      "s": 2.9
+    },
+    {
+      "in": 1055,
+      "out": 964,
+      "stop": "end_turn",
+      "s": 4.55
+    },
+    {
+      "in": 1055,
+      "out": 639,
+      "stop": "end_turn",
+      "s": 2.58
+    },
+    {
+      "in": 1040,
+      "out": 723,
+      "stop": "end_turn",
+      "s": 2.14
+    },
+    {
+      "in": 1040,
+      "out": 902,
+      "stop": "end_turn",
+      "s": 3.36
+    },
+    {
+      "in": 1040,
+      "out": 839,
+      "stop": "end_turn",
+      "s": 3.69
+    },
+    {
+      "in": 1040,
+      "out": 802,
+      "stop": "end_turn",
+      "s": 3.34
+    },
+    {
+      "in": 1040,
+      "out": 821,
+      "stop": "end_turn",
+      "s": 2.89
+    },
+    {
+      "in": 1040,
+      "out": 1476,
+      "stop": "end_turn",
+      "s": 4.92
+    },
+    {
+      "in": 1040,
+      "out": 1138,
+      "stop": "end_turn",
+      "s": 4.29
+    },
+    {
+      "in": 1509,
+      "out": 1891,
+      "stop": "end_turn",
+      "s": 7.79
+    },
+    {
+      "in": 1509,
+      "out": 1841,
+      "stop": "end_turn",
+      "s": 6.64
+    },
+    {
+      "in": 1509,
+      "out": 1639,
+      "stop": "end_turn",
+      "s": 6.27
+    },
+    {
+      "in": 706,
+      "out": 409,
+      "stop": "end_turn",
+      "s": 1.57
+    },
+    {
+      "in": 706,
+      "out": 351,
+      "stop": "end_turn",
+      "s": 1.32
+    },
+    {
+      "in": 706,
+      "out": 422,
+      "stop": "end_turn",
+      "s": 1.58
+    },
+    {
+      "in": 706,
+      "out": 557,
+      "stop": "end_turn",
+      "s": 1.86
+    },
+    {
+      "in": 1054,
+      "out": 991,
+      "stop": "end_turn",
+      "s": 3.71
+    },
+    {
+      "in": 1493,
+      "out": 1258,
+      "stop": "end_turn",
+      "s": 3.67
+    },
+    {
+      "in": 692,
+      "out": 198,
+      "stop": "end_turn",
+      "s": 0.95
+    },
+    {
+      "in": 1024,
+      "out": 804,
+      "stop": "end_turn",
+      "s": 3.24
+    },
+    {
+      "in": 1024,
+      "out": 778,
+      "stop": "end_turn",
+      "s": 3.08
+    },
+    {
+      "in": 1024,
+      "out": 607,
+      "stop": "end_turn",
+      "s": 2.77
+    },
+    {
+      "in": 1082,
+      "out": 160,
+      "stop": "end_turn",
+      "s": 1.15
+    },
+    {
+      "in": 1541,
+      "out": 1067,
+      "stop": "end_turn",
+      "s": 4.52
+    },
+    {
+      "in": 704,
+      "out": 565,
+      "stop": "end_turn",
+      "s": 2.83
+    },
+    {
+      "in": 704,
+      "out": 456,
+      "stop": "end_turn",
+      "s": 2.71
+    },
+    {
+      "in": 704,
+      "out": 468,
+      "stop": "end_turn",
+      "s": 1.52
+    },
+    {
+      "in": 704,
+      "out": 576,
+      "stop": "end_turn",
+      "s": 2.15
+    },
+    {
+      "in": 1054,
+      "out": 815,
+      "stop": "end_turn",
+      "s": 3.42
+    },
+    {
+      "in": 1054,
+      "out": 816,
+      "stop": "end_turn",
+      "s": 3.38
+    },
+    {
+      "in": 1054,
+      "out": 869,
+      "stop": "end_turn",
+      "s": 4.06
+    },
+    {
+      "in": 1054,
+      "out": 1139,
+      "stop": "end_turn",
+      "s": 4.09
+    },
+    {
+      "in": 1040,
+      "out": 458,
+      "stop": "end_turn",
+      "s": 2.14
+    },
+    {
+      "in": 1040,
+      "out": 530,
+      "stop": "end_turn",
+      "s": 2.18
+    },
+    {
+      "in": 1458,
+      "out": 2016,
+      "stop": "end_turn",
+      "s": 5.15
+    },
+    {
+      "in": 1458,
+      "out": 1572,
+      "stop": "end_turn",
+      "s": 5.96
+    },
+    {
+      "in": 676,
+      "out": 131,
+      "stop": "end_turn",
+      "s": 0.99
+    },
+    {
+      "in": 676,
+      "out": 131,
+      "stop": "end_turn",
+      "s": 0.93
+    },
+    {
+      "in": 676,
+      "out": 133,
+      "stop": "end_turn",
+      "s": 0.97
+    },
+    {
+      "in": 676,
+      "out": 150,
+      "stop": "end_turn",
+      "s": 1.0
+    },
+    {
+      "in": 1040,
+      "out": 566,
+      "stop": "end_turn",
+      "s": 2.34
+    },
+    {
+      "in": 1040,
+      "out": 689,
+      "stop": "end_turn",
+      "s": 3.06
+    },
+    {
+      "in": 1040,
+      "out": 522,
+      "stop": "end_turn",
+      "s": 2.86
+    },
+    {
+      "in": 1040,
+      "out": 628,
+      "stop": "end_turn",
+      "s": 3.03
+    },
+    {
+      "in": 1073,
+      "out": 1665,
+      "stop": "end_turn",
+      "s": 4.36
+    },
+    {
+      "in": 1528,
+      "out": 1412,
+      "stop": "end_turn",
+      "s": 6.03
+    },
+    {
+      "in": 1528,
+      "out": 1953,
+      "stop": "end_turn",
+      "s": 7.41
+    },
+    {
+      "in": 1528,
+      "out": 2220,
+      "stop": "end_turn",
+      "s": 7.6
+    },
+    {
+      "in": 1020,
+      "out": 790,
+      "stop": "end_turn",
+      "s": 3.55
+    },
+    {
+      "in": 1020,
+      "out": 498,
+      "stop": "end_turn",
+      "s": 2.08
+    },
+    {
+      "in": 1020,
+      "out": 573,
+      "stop": "end_turn",
+      "s": 2.61
+    },
+    {
+      "in": 1231,
+      "out": 474,
+      "stop": "end_turn",
+      "s": 2.04
+    },
+    {
+      "in": 1231,
+      "out": 466,
+      "stop": "end_turn",
+      "s": 2.38
+    },
+    {
+      "in": 1231,
+      "out": 474,
+      "stop": "end_turn",
+      "s": 1.99
+    },
+    {
+      "in": 1231,
+      "out": 400,
+      "stop": "end_turn",
+      "s": 1.82
+    },
+    {
+      "in": 1073,
+      "out": 751,
+      "stop": "end_turn",
+      "s": 3.35
+    },
+    {
+      "in": 1073,
+      "out": 871,
+      "stop": "end_turn",
+      "s": 3.66
+    },
+    {
+      "in": 1073,
+      "out": 680,
+      "stop": "end_turn",
+      "s": 2.79
+    },
+    {
+      "in": 1073,
+      "out": 1142,
+      "stop": "end_turn",
+      "s": 4.89
+    },
+    {
+      "in": 1071,
+      "out": 1051,
+      "stop": "end_turn",
+      "s": 4.45
+    },
+    {
+      "in": 1071,
+      "out": 1256,
+      "stop": "end_turn",
+      "s": 4.33
+    },
+    {
+      "in": 1071,
+      "out": 982,
+      "stop": "end_turn",
+      "s": 4.23
+    },
+    {
+      "in": 1071,
+      "out": 1496,
+      "stop": "end_turn",
+      "s": 5.08
+    },
+    {
+      "in": 1071,
+      "out": 823,
+      "stop": "end_turn",
+      "s": 3.09
+    },
+    {
+      "in": 1525,
+      "out": 1048,
+      "stop": "end_turn",
+      "s": 5.41
+    },
+    {
+      "in": 1525,
+      "out": 1815,
+      "stop": "end_turn",
+      "s": 5.38
+    },
+    {
+      "in": 1525,
+      "out": 2195,
+      "stop": "end_turn",
+      "s": 8.89
+    },
+    {
+      "in": 1525,
+      "out": 1522,
+      "stop": "end_turn",
+      "s": 5.24
+    },
+    {
+      "in": 341,
+      "out": 70,
+      "stop": "end_turn",
+      "s": 0.73
+    },
+    {
+      "in": 341,
+      "out": 70,
+      "stop": "end_turn",
+      "s": 0.57
+    },
+    {
+      "in": 341,
+      "out": 70,
+      "stop": "end_turn",
+      "s": 0.62
+    },
+    {
+      "in": 341,
+      "out": 70,
+      "stop": "end_turn",
+      "s": 0.62
+    },
+    {
+      "in": 1009,
+      "out": 618,
+      "stop": "end_turn",
+      "s": 1.93
+    },
+    {
+      "in": 1009,
+      "out": 500,
+      "stop": "end_turn",
+      "s": 1.88
+    },
+    {
+      "in": 1009,
+      "out": 559,
+      "stop": "end_turn",
+      "s": 2.07
+    },
+    {
+      "in": 1009,
+      "out": 494,
+      "stop": "end_turn",
+      "s": 2.31
+    },
+    {
+      "in": 1062,
+      "out": 744,
+      "stop": "end_turn",
+      "s": 2.77
+    },
+    {
+      "in": 1062,
+      "out": 1243,
+      "stop": "end_turn",
+      "s": 5.46
+    },
+    {
+      "in": 1062,
+      "out": 1392,
+      "stop": "end_turn",
+      "s": 5.51
+    },
+    {
+      "in": 1538,
+      "out": 2418,
+      "stop": "end_turn",
+      "s": 8.1
+    },
+    {
+      "in": 1538,
+      "out": 2038,
+      "stop": "end_turn",
+      "s": 6.87
+    },
+    {
+      "in": 1538,
+      "out": 2299,
+      "stop": "end_turn",
+      "s": 9.39
+    },
+    {
+      "in": 1018,
+      "out": 758,
+      "stop": "end_turn",
+      "s": 3.65
+    },
+    {
+      "in": 1203,
+      "out": 299,
+      "stop": "end_turn",
+      "s": 1.1
+    },
+    {
+      "in": 1203,
+      "out": 321,
+      "stop": "end_turn",
+      "s": 1.27
+    },
+    {
+      "in": 1547,
+      "out": 1054,
+      "stop": "end_turn",
+      "s": 4.29
+    },
+    {
+      "in": 1547,
+      "out": 1375,
+      "stop": "end_turn",
+      "s": 4.48
+    },
+    {
+      "in": 1547,
+      "out": 1842,
+      "stop": "end_turn",
+      "s": 7.36
+    },
+    {
+      "in": 784,
+      "out": 295,
+      "stop": "end_turn",
+      "s": 1.48
+    },
+    {
+      "in": 1062,
+      "out": 1115,
+      "stop": "end_turn",
+      "s": 4.68
+    },
+    {
+      "in": 1062,
+      "out": 903,
+      "stop": "end_turn",
+      "s": 4.39
+    },
+    {
+      "in": 1062,
+      "out": 1311,
+      "stop": "end_turn",
+      "s": 5.29
+    },
+    {
+      "in": 1062,
+      "out": 1471,
+      "stop": "end_turn",
+      "s": 4.96
+    },
+    {
+      "in": 1050,
+      "out": 1275,
+      "stop": "end_turn",
+      "s": 5.32
+    },
+    {
+      "in": 1050,
+      "out": 1106,
+      "stop": "end_turn",
+      "s": 3.78
+    },
+    {
+      "in": 1050,
+      "out": 1079,
+      "stop": "end_turn",
+      "s": 5.56
+    },
+    {
+      "in": 1050,
+      "out": 949,
+      "stop": "end_turn",
+      "s": 4.36
+    },
+    {
+      "in": 1050,
+      "out": 1029,
+      "stop": "end_turn",
+      "s": 3.67
+    },
+    {
+      "in": 1050,
+      "out": 714,
+      "stop": "end_turn",
+      "s": 2.95
+    },
+    {
+      "in": 1487,
+      "out": 1886,
+      "stop": "end_turn",
+      "s": 7.38
+    },
+    {
+      "in": 1016,
+      "out": 575,
+      "stop": "end_turn",
+      "s": 1.98
+    },
+    {
+      "in": 1016,
+      "out": 678,
+      "stop": "end_turn",
+      "s": 2.9
+    },
+    {
+      "in": 1135,
+      "out": 357,
+      "stop": "end_turn",
+      "s": 1.5
+    },
+    {
+      "in": 1135,
+      "out": 318,
+      "stop": "end_turn",
+      "s": 1.37
+    },
+    {
+      "in": 1135,
+      "out": 278,
+      "stop": "end_turn",
+      "s": 1.49
+    },
+    {
+      "in": 1135,
+      "out": 381,
+      "stop": "end_turn",
+      "s": 1.36
+    }
+  ]
+}
