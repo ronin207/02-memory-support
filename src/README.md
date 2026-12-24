@@ -1,4 +1,4 @@
-# Evaluations behind the paper
+# Code and results of the paper's experiments
 
 This folder holds the experiments of *Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems* (ACM SAC 2027): the scripts, and the results they produced.
 
