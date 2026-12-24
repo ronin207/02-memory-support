@@ -15,7 +15,7 @@ Quick check, no models and no installation beyond Python 3:
 
 ## Licence
 
-These terms cover this `mem-support/` folder only.
+These terms cover this `benchmark/` folder only.
 
 - Code (`kit/` except `kit/data/`, and `dataset/validate_cases.py`): MIT, see `LICENSE`.
 - Data (`dataset/*.json` and `kit/data/`): Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-DATA`.
