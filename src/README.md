@@ -70,7 +70,7 @@ To run the Table 5 experiment again:
 
 `ORDER_LIMIT=1` adds source A before source B, as in the paper. The `mv` line is needed because the Cognee script continues from an existing result file, and skips every test that is already in it. Put `CASE_LIMIT=1` in front as well to try one case out of 40.
 
-On an Apple M5 laptop, one case (two tests) took about 1 minute for Mem0, 2.5 minutes for Cognee and 3.5 minutes for Graphiti. In that trial the outcomes were the same as the stored ones. The wording of the stored memories can differ between runs, and an outcome can change with it.
+The wording of the stored memories can differ between runs, and an outcome can change with it.
 
 For the other experiments, use the environment of the system that the script tests. The start of each script describes its settings. Two experiments need more:
 
@@ -79,7 +79,7 @@ For the other experiments, use the environment of the system that the script tes
 
 The local models run at temperature zero. `ollama list` shows the digests, which should start with: `llama3.1:8b` 46e0c10c, `gemma3:12b` f4031aab, `mistral:latest` 6577803a, `nomic-embed-text` 0a109f42.
 
-Run Ollama with its default settings. The Homebrew service sets `OLLAMA_FLASH_ATTENTION=1` and `OLLAMA_KV_CACHE_TYPE=q8_0`, and with these the reader study gave different answers on the case we re-ran.
+Run Ollama with its default settings. The Homebrew service sets `OLLAMA_FLASH_ATTENTION=1` and `OLLAMA_KV_CACHE_TYPE=q8_0`, which can change the answers.
 
 ## Labelling sheets
 
