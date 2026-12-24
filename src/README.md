@@ -74,7 +74,7 @@ The wording of the stored memories can differ between runs, and an outcome can c
 
 For the other experiments, use the environment of the system that the script tests. The start of each script describes its settings. Two experiments need more:
 
-- `recovery-check/`: the script does not call a model itself. Import `build_cases`, `run` and `score` from `recoverability_experiment.py`, and pass `run` a function that takes a system prompt and a user prompt and returns the model's answer.
+- `recovery-check/` (Table 7): the script does not call a model itself. Import `build_cases` and `run` from `recoverability_experiment.py`, and pass `run` a function that takes a system prompt and a user prompt and returns the model's answer. Save what `run` returns as JSON, in a file whose name ends in `_judge_dump.json`, and score it with `rescore_recov_local.py`. The paper used 48 cases, the default seed, `gemma3:12b`, and one answer per question; `run` asks three times.
 - `bedrock/`: also needs `boto3` (1.44.21 was used) and an AWS account with access to the models. These runs cost money.
 
 The local models run at temperature zero. `ollama list` shows the digests, which should start with: `llama3.1:8b` 46e0c10c, `gemma3:12b` f4031aab, `mistral:latest` 6577803a, `nomic-embed-text` 0a109f42.

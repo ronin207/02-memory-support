@@ -4,7 +4,7 @@ Code and data for the paper "Losing Track of Sources: Measuring and Preventing R
 
 ## Folders
 
-- `src/`: the code and results of the paper's experiments on Graphiti, Mem0 and Cognee. Start here to reproduce the paper.
+- `src/`: the code and results of the paper's experiments on Graphiti, Mem0 and Cognee. Start here to check the paper's numbers or to run the experiments again.
 - `benchmark/`: the dataset (40 two-source cases) and a scoring tool, for testing another memory system. It runs without `src/`.
 
 ## Quick start
