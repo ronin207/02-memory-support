@@ -79,6 +79,8 @@ For the other experiments, use the environment of the system that the script tes
 
 The local models run at temperature zero. `ollama list` shows the digests, which should start with: `llama3.1:8b` 46e0c10c, `gemma3:12b` f4031aab, `mistral:latest` 6577803a, `nomic-embed-text` 0a109f42.
 
+Run Ollama with its default settings. The Homebrew service sets `OLLAMA_FLASH_ATTENTION=1` and `OLLAMA_KV_CACHE_TYPE=q8_0`, and with these the reader study gave different answers on the case we re-ran.
+
 ## Labelling sheets
 
 In the reader study, answers were labelled on shuffled sheets. The `*_KEYMAP_do-not-open.json` files say which case each row came from. Do not open them before labelling a sheet yourself.
