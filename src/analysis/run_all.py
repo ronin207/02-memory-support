@@ -65,7 +65,7 @@ def main() -> int:
            "## 2. Wilson 95% intervals (percent)", "", "| proportion | k/n = rate [low, high] |", "|---|---|"]
     md += [f"| {a} | {b} |" for a, b in ci_rows(rows)]
     d = retest["denominators"]
-    md += ["", "## 3. Retest denominators (Table 4 `n/r` row)", "",
+    md += ["", "## 3. Retest denominators (Table 6 `n/r` row)", "",
            f"- Items labelled in the retest: {d['items_labelled_in_retest']} ({d['of_which_post_deletion']} post-deletion + {d['of_which_b_only']} B-only).",
            f"- Rubric-asserting probes re-read: {d['retest_rubric_asserting_probes']} (first pass {d['first_pass_rubric_probes']}); strict probes {d['retest_strict_probes']} (first pass {d['first_pass_strict_probes']}).",
            f"- Strict cases: initial {d['initial_strict_cases']} of {d['cases_in_study']}, retest {d['retest_strict_cases']} of {d['cases_in_study']}.",

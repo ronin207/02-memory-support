@@ -5147,7 +5147,7 @@
       "execution_error": {
         "type": "WorkerFailure",
         "rc": 1,
-        "message": "  File \"/Users/takumiotsuka/Library/Mobile Documents/com~apple~CloudDocs/Desktop/Work/aift/do-x20/work/empirical-validation/envs/cognee/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py\", line 2478, in exception_type |     raise APIConnectionError( | litellm.exceptio"
+        "message": "  File \"work/empirical-validation/envs/cognee/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py\", line 2478, in exception_type |     raise APIConnectionError( | litellm.exceptio"
       }
     },
     {
@@ -5158,7 +5158,7 @@
       "execution_error": {
         "type": "WorkerFailure",
         "rc": 1,
-        "message": "  File \"/Users/takumiotsuka/Library/Mobile Documents/com~apple~CloudDocs/Desktop/Work/aift/do-x20/work/empirical-validation/envs/cognee/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py\", line 2478, in exception_type |     raise APIConnectionError( | litellm.exceptio"
+        "message": "  File \"work/empirical-validation/envs/cognee/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py\", line 2478, in exception_type |     raise APIConnectionError( | litellm.exceptio"
       }
     }
   ]

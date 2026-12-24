@@ -8,8 +8,8 @@ PASS: 79, MISMATCH: 0, ERROR: 0, NOT-COMPUTABLE: 2
 
 | status | id | where | what | paper | stored | note |
 |---|---|---|---|---|---|---|
-| NOT-COMPUTABLE | NC-joint-rules | 04 sec:joint | reference rules: 0 of 160 must-drop and 0 of 160 must-keep |  | None | live_graphiti_agt_cedar_v3_verification.json says verified:true but the replay needs agt-cedar-lifecycle, which is not in the repo |
-| NOT-COMPUTABLE | NC-node-summary | 04 RQ1 | withdrawn identifier remains in a node summary in 20 of 35 stores |  | None | the stores (FalkorDB files) are not in the repo; per-probe contexts exist but this count was not mapped |
+| NOT-COMPUTABLE | NC-joint-rules | 4.2.4 | reference rules: 0 of 160 must-drop and 0 of 160 must-keep |  | None | live_graphiti_agt_cedar_v3_verification.json says verified:true but the replay needs agt-cedar-lifecycle, which is not in the repo |
+| NOT-COMPUTABLE | NC-node-summary | 4.1.2 | withdrawn identifier remains in a node summary in 20 of 35 stores |  | None | the stores (FalkorDB files) are not in the repo; per-probe contexts exist but this count was not mapped |
 
 Only non-PASS rows are listed; the full table is `out/paper_counts.json`.
 
@@ -47,7 +47,7 @@ paper values in `check_paper_counts.py` were typed from the current draft and mu
 | answer surface, post-deletion strict retest, cases | 14/35 = 40% [26, 56] |
 | answer surface, post-deletion rubric, cases | 14/35 = 40% [26, 56] |
 
-## 3. Retest denominators (Table 4 `n/r` row)
+## 3. Retest denominators (Table 6 `n/r` row)
 
 - Items labelled in the retest: 280 (140 post-deletion + 140 B-only).
 - Rubric-asserting probes re-read: 46 (first pass 45); strict probes 42 (first pass 35).

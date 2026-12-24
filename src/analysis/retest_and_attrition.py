@@ -98,7 +98,7 @@ def attrition() -> dict:
 
 def main() -> int:
     r = retest()
-    print("== Retest (Table 4 row, 11 vs 14 of 35)")
+    print("== Retest (Table 6 row, 11 vs 14 of 35)")
     print(json.dumps({k: r[k] for k in ("denominators", "agreement", "cases_lost_in_retest", "cases_gained_in_retest", "n_disagreements")}, indent=1))
     print("disagreements:", r["disagreements"])
     a = attrition()

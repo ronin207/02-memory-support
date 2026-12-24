@@ -17,9 +17,7 @@ from __future__ import annotations
 import asyncio, json, os, sys
 from pathlib import Path
 
-ROOT = Path("/Users/takumiotsuka/Library/Mobile Documents/com~apple~CloudDocs/Desktop/Work/aift/do-x20")
-sys.path.insert(0, str(ROOT / "work/empirical-validation/vendor/cognee"))
-HERE = ROOT / "work/live-graphiti-agt-cedar"
+HERE = Path(__file__).resolve().parent
 CORPUS = HERE / "corpus-v4-matched.json"
 MODEL = os.getenv("COGNEE_LLM_MODEL", "llama3.1:8b")
 _TAG = MODEL.replace(":", "").replace(".", "").replace("/", "")
