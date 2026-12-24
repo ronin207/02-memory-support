@@ -82,6 +82,8 @@ Subclass `wkit.adapter.MemoryAdapter` (about ten lines):
         def surfaces(self): return {"stored": self.store.dump_text()}          # add "retrieved", "asserted" if you can
         def meta(self): return {"deletion": "records tagged with the source"}   # say how withdrawal was implemented
 
+Save the class in a file inside `benchmark/kit/`, for example `my_adapter.py`, and from that folder run `python3 run_kit.py run --adapter my_adapter:MyAdapter`.
+
 If the system has no source-level deletion, state how you built it in `meta()['deletion']`; that choice is part of what is tested. The scorer reports every
 surface separately. See `wkit/adapter.py` for the contract and `wkit/adapters/reference.py` for three adapters that need no model.
 

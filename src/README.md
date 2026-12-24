@@ -89,6 +89,7 @@ In the reader study, answers were labelled on shuffled sheets. The `*_KEYMAP_do-
 
 - No script is listed for the "Adapter, extraction off" row of Table 8.
 - Two counts cannot be recomputed from this repository: the check of the reference rules in §4.2.4, which needs an external tool (`agt-cedar-lifecycle`), and the number of Graphiti stores whose node summary keeps the revoked identifier, which needs the database files.
+- Two experiments cannot be run again from this repository alone. The retrieval controls of §4.1.2 read the databases that the reader study creates, so run the reader study first and update `common-corpus/results/nativereader_group_locations.json`. `run_live_experiment_v3.py` (§4.2.4) needs `agt-cedar-lifecycle`.
 - Some script descriptions mention folders of an earlier workspace (`work/...`, `envs/...`).
 
 ## Runs that are not in the paper

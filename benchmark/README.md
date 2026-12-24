@@ -1,4 +1,4 @@
-# Losing Track of Sources: dataset, scoring kit and experiments
+# Losing Track of Sources: dataset and scoring tool
 
 Material for the paper "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems" (ACM SAC 2027).
 
