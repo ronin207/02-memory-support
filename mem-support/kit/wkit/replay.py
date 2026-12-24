@@ -1,4 +1,4 @@
-"""Re-score the paper's stored runs (no models needed) and check them against the paper's screening table (Table 3)."""
+"""Re-score the paper's stored runs (no models needed) and check them against the paper's screening table (Table 5)."""
 from __future__ import annotations
 
 import json
@@ -6,8 +6,8 @@ import json
 from .runner import DATA
 from .score import score_results
 
-# eligible events; exclusive marker remains (del. A, del. B); shared marker lost (del. A, del. B)   [paper, Table 3]
-PAPER_TABLE3 = {
+# eligible events; exclusive marker remains (del. A, del. B); shared marker lost (del. A, del. B)   [paper, Table 5]
+PAPER_SCREENING = {
     "graphiti": (40, "15/20", "12/20", "0/20", "0/20"),
     "mem0": (76, "2/38", "0/38", "5/38", "0/38"),
     "cognee": (78, "0/39", "0/39", "0/39", "0/39"),
@@ -32,7 +32,7 @@ def row_from(sc: dict) -> tuple:
 
 def check(scores: dict[str, dict]) -> list[tuple[str, bool, str]]:
     res = []
-    for name, want in PAPER_TABLE3.items():
+    for name, want in PAPER_SCREENING.items():
         got = row_from(scores[name])
         res.append((name, got == want, f"kit {got} vs paper {want}"))
     return res

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Live window sweep for Mem0: does the first-writer loss survive other memories in the store? (the runner behind the paper's Table 6)
+"""Live window sweep for Mem0: does the first-writer loss survive other memories in the store? (not reported in the paper)
 
 Fixes source order (A first, then B), the identical shared sentence and an extraction prompt, and varies only what sits in the store before A and
 B arrive, with N added memories (stored without extraction, tagged source-D, never withdrawn):

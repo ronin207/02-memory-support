@@ -7,7 +7,7 @@
     python3 run_kit.py run --adapter mem0 --cases ir01,sh01       # live Mem0 (needs mem0ai and a local Ollama server)
     python3 run_kit.py run --adapter mypkg.mymod:MyAdapter        # your own system: subclass wkit.adapter.MemoryAdapter
     python3 run_kit.py score results/<file>.json                  # re-score and rewrite the reports for a results file
-    python3 run_kit.py sweep-replay [--check]                     # the window sweep (Table 6): replay of the 400 stored events
+    python3 run_kit.py sweep-replay [--check]                     # the window sweep (not reported in the paper): replay of the 400 stored events
     python3 run_kit.py sweep --cases ir01 --n 0,10 --kinds near   # live window sweep (Mem0 only)
     python3 run_kit.py causal-replay [--check]                    # the paired retrieval intervention: replay of the 440 stored events (no live runner)
 """
@@ -114,8 +114,8 @@ def main() -> int:
     r.add_argument("--cases", help="comma list of case ids (default: all 40)"); r.add_argument("--order", default="A-B", choices=["A-B", "B-A"])
     r.add_argument("--withdrawals", default="A,B"); r.add_argument("--out"); r.set_defaults(fn=cmd_run)
     s = sub.add_parser("score"); s.add_argument("results"); s.set_defaults(fn=cmd_score)
-    p = sub.add_parser("replay"); p.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the paper's Table 3"); p.set_defaults(fn=cmd_replay)
-    w = sub.add_parser("sweep-replay"); w.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the paper's Table 6"); w.set_defaults(fn=cmd_sweep_replay)
+    p = sub.add_parser("replay"); p.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the paper's Table 5"); p.set_defaults(fn=cmd_replay)
+    w = sub.add_parser("sweep-replay"); w.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the stored sweep counts"); w.set_defaults(fn=cmd_sweep_replay)
     c = sub.add_parser("causal-replay"); c.add_argument("--check", action="store_true", help="exit 1 unless the replay equals the paper's intervention results"); c.set_defaults(fn=cmd_causal_replay)
     v = sub.add_parser("sweep", help="live window sweep (Mem0 only: run this with the interpreter of an environment that has mem0ai)")
     v.add_argument("--cases", help="comma list of case ids (default all 40)"); v.add_argument("--n", default="0,10,30,100"); v.add_argument("--kinds", default="near,clone,far")

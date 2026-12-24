@@ -111,7 +111,7 @@ def write_csv(scored: dict, path: Path) -> None:
 
 
 def paper_table(by_system: dict[str, dict], surface: str = "inspected") -> str:
-    """The paper's screening table layout (Table 3), from scored replays."""
+    """The paper's screening table layout (Table 5), from scored replays."""
     out = ["| system | eligible events | exclusive marker remains, del. A | del. B | shared marker lost, del. A | del. B |", "|---|---|---|---|---|---|"]
     for name, sc in by_system.items():
         s = sc["summary"].get(surface, {})

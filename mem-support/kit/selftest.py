@@ -60,9 +60,9 @@ ok(s["A"]["classes"]["a_only"]["violations"] == s["A"]["eligible"] > 0 and s["B"
 
 # 5. replay of the paper's stored runs equals the paper's screening table
 for name, good, msg in check(replay_scores()):
-    ok(good, f"replay {name} equals the paper's Table 3: {msg}")
+    ok(good, f"replay {name} equals the paper's Table 5: {msg}")
 
-# 6. replay of the paper's window sweep equals the paper's Table 6 and the figures quoted with it
+# 6. replay of the window sweep (not reported in the paper) equals its recorded counts
 for name, good, msg in sweepmod.check(sweepmod.load_events()):
     ok(good, f"sweep replay {name}: {msg}")
 ok(len(json.loads((DATA / "sweep_cases.json").read_text())) == 40, "the sweep corpus has 40 cases")

@@ -17,7 +17,7 @@ from .score import wilson
 
 HERE = Path(__file__).resolve().parent
 KINDS = ("none", "near", "clone", "far")
-# the paper's Table 6 and the figures quoted next to it: eligible losses of 40 per cell
+# recorded counts of the window sweep (not reported in the paper): eligible losses of 40 per cell
 PAPER_LOSSES = {("none", 0): 32, ("near", 10): 14, ("near", 30): 8, ("near", 100): 8, ("clone", 10): 0, ("clone", 30): 0, ("clone", 100): 0,
                 ("far", 10): 15, ("far", 30): 13, ("far", 100): 13}
 PAPER_COINCIDENCE = (103, 103, 297, 297)  # single-tag events lost / single-tag events; other events kept / other events
